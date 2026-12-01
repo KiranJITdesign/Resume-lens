@@ -1,0 +1,5636 @@
+{
+  "source": "archive (2)/Resume/Resume.csv",
+  "datasetRows": 2483,
+  "categoryCount": 24,
+  "profiles": {
+    "ACCOUNTANT": {
+      "samples": 118,
+      "avgWords": 775,
+      "medianWords": 722,
+      "p25Words": 638,
+      "p75Words": 833,
+      "metricsRate": 69,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 10
+      },
+      "requiredSkills": [
+        "Accounting",
+        "Financial",
+        "Excel",
+        "Financial Statements",
+        "Accounts Payable",
+        "Payroll",
+        "General Ledger",
+        "Sales",
+        "Reporting",
+        "QuickBooks",
+        "Budget",
+        "Closing",
+        "Billing",
+        "Inventory",
+        "TAX",
+        "Finance",
+        "Credit",
+        "Balance Sheet",
+        "Contracts",
+        "Accounts Receivable",
+        "Fixed Assets",
+        "Accountant",
+        "Financial Reports",
+        "SAP",
+        "PowerPoint",
+        "Microsoft Office",
+        "Financial Reporting",
+        "AR"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "dfas",
+          "weight": 0.0581
+        },
+        {
+          "term": "experience accountant",
+          "weight": 0.0577
+        },
+        {
+          "term": "senior accountant",
+          "weight": 0.0573
+        },
+        {
+          "term": "accountant current",
+          "weight": 0.057
+        },
+        {
+          "term": "monthly balance",
+          "weight": 0.0553
+        },
+        {
+          "term": "accounting accountant",
+          "weight": 0.0538
+        },
+        {
+          "term": "accountant professional",
+          "weight": 0.0538
+        },
+        {
+          "term": "preparation financial",
+          "weight": 0.0531
+        },
+        {
+          "term": "staff accountant",
+          "weight": 0.053
+        },
+        {
+          "term": "variance analysis",
+          "weight": 0.0516
+        },
+        {
+          "term": "bank reconciliation",
+          "weight": 0.0515
+        },
+        {
+          "term": "accrual",
+          "weight": 0.0501
+        },
+        {
+          "term": "balance sheet",
+          "weight": 0.0495
+        },
+        {
+          "term": "monthly bank",
+          "weight": 0.0495
+        },
+        {
+          "term": "prepaid",
+          "weight": 0.0494
+        },
+        {
+          "term": "job costing",
+          "weight": 0.0493
+        },
+        {
+          "term": "gl",
+          "weight": 0.0489
+        },
+        {
+          "term": "knowledge accounting",
+          "weight": 0.0483
+        },
+        {
+          "term": "sheet accounts",
+          "weight": 0.0476
+        },
+        {
+          "term": "fixed assets",
+          "weight": 0.0476
+        },
+        {
+          "term": "end closing",
+          "weight": 0.0476
+        },
+        {
+          "term": "fixed asset",
+          "weight": 0.0473
+        },
+        {
+          "term": "account reconciliations",
+          "weight": 0.0466
+        },
+        {
+          "term": "close process",
+          "weight": 0.0463
+        },
+        {
+          "term": "use tax",
+          "weight": 0.0462
+        },
+        {
+          "term": "tax accounting",
+          "weight": 0.0454
+        },
+        {
+          "term": "accountant",
+          "weight": 0.0454
+        },
+        {
+          "term": "year-end audit",
+          "weight": 0.0452
+        },
+        {
+          "term": "sheet bank",
+          "weight": 0.0452
+        },
+        {
+          "term": "accruals",
+          "weight": 0.045
+        },
+        {
+          "term": "ledger accounting",
+          "weight": 0.0448
+        },
+        {
+          "term": "reconciliations accounting",
+          "weight": 0.0446
+        },
+        {
+          "term": "reconciled bank",
+          "weight": 0.0443
+        },
+        {
+          "term": "gaap",
+          "weight": 0.0442
+        },
+        {
+          "term": "accounting manager",
+          "weight": 0.0441
+        },
+        {
+          "term": "preparation monthly",
+          "weight": 0.0441
+        },
+        {
+          "term": "sales tax",
+          "weight": 0.044
+        },
+        {
+          "term": "reconciliation accounting",
+          "weight": 0.0439
+        },
+        {
+          "term": "end close",
+          "weight": 0.0439
+        },
+        {
+          "term": "royalty",
+          "weight": 0.0437
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 33.41,
+          "samples": 94
+        },
+        {
+          "coverage": 0.14,
+          "score": 33.49,
+          "samples": 24
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "15906625",
+          "title": "ACCOUNTANT",
+          "words": 731
+        },
+        {
+          "id": "21031285",
+          "title": "ACCOUNTANT",
+          "words": 738
+        }
+      ]
+    },
+    "ADVOCATE": {
+      "samples": 118,
+      "avgWords": 818,
+      "medianWords": 711,
+      "p25Words": 628,
+      "p75Words": 919,
+      "metricsRate": 64,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 14
+      },
+      "requiredSkills": [
+        "Excel",
+        "Sales",
+        "Customer Service",
+        "Scheduling",
+        "Leadership",
+        "Insurance",
+        "Database",
+        "Data Entry",
+        "Billing",
+        "Filing",
+        "Financial",
+        "PowerPoint",
+        "Research",
+        "Credit",
+        "Phone",
+        "Progress",
+        "Microsoft Word",
+        "Coaching",
+        "Inventory",
+        "Counseling",
+        "Forms",
+        "Agency",
+        "Presentations",
+        "Customer Satisfaction",
+        "Microsoft Office",
+        "Payroll",
+        "Materials",
+        "Personnel"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "advocate professional",
+          "weight": 0.0666
+        },
+        {
+          "term": "service advocate",
+          "weight": 0.0584
+        },
+        {
+          "term": "knoxville tn",
+          "weight": 0.056
+        },
+        {
+          "term": "aix",
+          "weight": 0.0531
+        },
+        {
+          "term": "domestic violence",
+          "weight": 0.0465
+        },
+        {
+          "term": "knoxville",
+          "weight": 0.0463
+        },
+        {
+          "term": "patient advocate",
+          "weight": 0.0436
+        },
+        {
+          "term": "sexual assault",
+          "weight": 0.0434
+        },
+        {
+          "term": "victim",
+          "weight": 0.0408
+        },
+        {
+          "term": "victims",
+          "weight": 0.0407
+        },
+        {
+          "term": "social work",
+          "weight": 0.0394
+        },
+        {
+          "term": "head start",
+          "weight": 0.039
+        },
+        {
+          "term": "mds",
+          "weight": 0.039
+        },
+        {
+          "term": "advocate",
+          "weight": 0.0386
+        },
+        {
+          "term": "sports medicine",
+          "weight": 0.0385
+        },
+        {
+          "term": "personal banker",
+          "weight": 0.0385
+        },
+        {
+          "term": "trauma",
+          "weight": 0.0384
+        },
+        {
+          "term": "crisis intervention",
+          "weight": 0.0383
+        },
+        {
+          "term": "biomedical",
+          "weight": 0.0378
+        },
+        {
+          "term": "wound care",
+          "weight": 0.0378
+        },
+        {
+          "term": "assault",
+          "weight": 0.0376
+        },
+        {
+          "term": "banker",
+          "weight": 0.0373
+        },
+        {
+          "term": "solaris",
+          "weight": 0.0372
+        },
+        {
+          "term": "websphere",
+          "weight": 0.0371
+        },
+        {
+          "term": "violence",
+          "weight": 0.0365
+        },
+        {
+          "term": "wound",
+          "weight": 0.0363
+        },
+        {
+          "term": "social worker",
+          "weight": 0.0358
+        },
+        {
+          "term": "compounding",
+          "weight": 0.0358
+        },
+        {
+          "term": "caseload",
+          "weight": 0.0356
+        },
+        {
+          "term": "tivoli",
+          "weight": 0.0355
+        },
+        {
+          "term": "treatment plans",
+          "weight": 0.0352
+        },
+        {
+          "term": "injections",
+          "weight": 0.0346
+        },
+        {
+          "term": "nursing care",
+          "weight": 0.0346
+        },
+        {
+          "term": "cardiology",
+          "weight": 0.0345
+        },
+        {
+          "term": "healthcare administration",
+          "weight": 0.0344
+        },
+        {
+          "term": "veritas",
+          "weight": 0.0344
+        },
+        {
+          "term": "tibco",
+          "weight": 0.0344
+        },
+        {
+          "term": "registered nurse",
+          "weight": 0.0339
+        },
+        {
+          "term": "autism",
+          "weight": 0.0334
+        },
+        {
+          "term": "pharmacy technician",
+          "weight": 0.0333
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.04,
+          "score": 26.16,
+          "samples": 111
+        },
+        {
+          "coverage": 0.13,
+          "score": 36.51,
+          "samples": 6
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "14445309",
+          "title": "ADVOCATE",
+          "words": 614
+        },
+        {
+          "id": "35474904",
+          "title": "ADVOCATE",
+          "words": 1007
+        }
+      ]
+    },
+    "AGRICULTURE": {
+      "samples": 63,
+      "avgWords": 830,
+      "medianWords": 775,
+      "p25Words": 650,
+      "p75Words": 942,
+      "metricsRate": 57,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 95,
+        "Certifications": 16
+      },
+      "requiredSkills": [
+        "Excel",
+        "Research",
+        "PowerPoint",
+        "Power Point",
+        "Sales",
+        "Marketing",
+        "Materials",
+        "Customer Service",
+        "Presentations",
+        "Progress",
+        "Microsoft Word",
+        "Government",
+        "Training Materials",
+        "Agency",
+        "Finance",
+        "Managing",
+        "Proposals",
+        "Credit",
+        "Recruitment",
+        "Data Collection",
+        "Teaching",
+        "Data Entry",
+        "Reporting",
+        "Leadership",
+        "Focus",
+        "English",
+        "Strategic Planning",
+        "Implementation"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "agriculture",
+          "weight": 0.0876
+        },
+        {
+          "term": "land use",
+          "weight": 0.0704
+        },
+        {
+          "term": "natural resources",
+          "weight": 0.0681
+        },
+        {
+          "term": "livestock",
+          "weight": 0.0632
+        },
+        {
+          "term": "irrigation",
+          "weight": 0.062
+        },
+        {
+          "term": "assay",
+          "weight": 0.0611
+        },
+        {
+          "term": "crop",
+          "weight": 0.0594
+        },
+        {
+          "term": "jamaica",
+          "weight": 0.0589
+        },
+        {
+          "term": "molecular",
+          "weight": 0.0585
+        },
+        {
+          "term": "farmers",
+          "weight": 0.0565
+        },
+        {
+          "term": "pest",
+          "weight": 0.0565
+        },
+        {
+          "term": "conservation",
+          "weight": 0.0551
+        },
+        {
+          "term": "agricultural",
+          "weight": 0.0534
+        },
+        {
+          "term": "protein",
+          "weight": 0.0518
+        },
+        {
+          "term": "trees",
+          "weight": 0.0513
+        },
+        {
+          "term": "soil",
+          "weight": 0.0509
+        },
+        {
+          "term": "needs students",
+          "weight": 0.049
+        },
+        {
+          "term": "dna",
+          "weight": 0.0487
+        },
+        {
+          "term": "oxford",
+          "weight": 0.0475
+        },
+        {
+          "term": "environmental science",
+          "weight": 0.0474
+        },
+        {
+          "term": "annual meeting",
+          "weight": 0.0467
+        },
+        {
+          "term": "land",
+          "weight": 0.046
+        },
+        {
+          "term": "programme",
+          "weight": 0.0457
+        },
+        {
+          "term": "characterization",
+          "weight": 0.0457
+        },
+        {
+          "term": "adult education",
+          "weight": 0.0448
+        },
+        {
+          "term": "student leadership",
+          "weight": 0.0446
+        },
+        {
+          "term": "creditors",
+          "weight": 0.0442
+        },
+        {
+          "term": "international trade",
+          "weight": 0.043
+        },
+        {
+          "term": "choir",
+          "weight": 0.043
+        },
+        {
+          "term": "extension",
+          "weight": 0.0426
+        },
+        {
+          "term": "biological",
+          "weight": 0.0426
+        },
+        {
+          "term": "formulation",
+          "weight": 0.0424
+        },
+        {
+          "term": "malaysia",
+          "weight": 0.0422
+        },
+        {
+          "term": "gis",
+          "weight": 0.042
+        },
+        {
+          "term": "therapeutic",
+          "weight": 0.042
+        },
+        {
+          "term": "society america",
+          "weight": 0.0414
+        },
+        {
+          "term": "permit",
+          "weight": 0.0413
+        },
+        {
+          "term": "research assistant",
+          "weight": 0.0412
+        },
+        {
+          "term": "arcgis",
+          "weight": 0.0411
+        },
+        {
+          "term": "frameworks",
+          "weight": 0.0411
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 19.65,
+          "samples": 59
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "54246169",
+          "title": "AGRICULTURE ADVISOR AND LANGUAGE OFFICER",
+          "words": 912
+        },
+        {
+          "id": "28165687",
+          "title": "UT-TSU AGRICULTURE / 4-H EXTENSION AGENT TRAINEE",
+          "words": 809
+        }
+      ]
+    },
+    "APPAREL": {
+      "samples": 97,
+      "avgWords": 747,
+      "medianWords": 745,
+      "p25Words": 629,
+      "p75Words": 888,
+      "metricsRate": 60,
+      "sectionRates": {
+        "Professional summary": 99,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 94,
+        "Certifications": 12
+      },
+      "requiredSkills": [
+        "Sales",
+        "Inventory",
+        "Merchandising",
+        "Customer Service",
+        "Excel",
+        "Leadership",
+        "Marketing",
+        "Payroll",
+        "Fashion",
+        "Selling",
+        "Scheduling",
+        "Retail",
+        "Personnel",
+        "Credit",
+        "Microsoft Office",
+        "Reporting",
+        "Receiving",
+        "PowerPoint",
+        "Shipping",
+        "Delivery",
+        "Market",
+        "Closing",
+        "Managing",
+        "Purchasing",
+        "Materials",
+        "Research",
+        "Database",
+        "Coaching"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "assortment",
+          "weight": 0.0546
+        },
+        {
+          "term": "fabric",
+          "weight": 0.0525
+        },
+        {
+          "term": "factories",
+          "weight": 0.0521
+        },
+        {
+          "term": "stylists",
+          "weight": 0.0521
+        },
+        {
+          "term": "garments",
+          "weight": 0.0515
+        },
+        {
+          "term": "apparel",
+          "weight": 0.0498
+        },
+        {
+          "term": "garment",
+          "weight": 0.0483
+        },
+        {
+          "term": "makeup",
+          "weight": 0.0472
+        },
+        {
+          "term": "stylist",
+          "weight": 0.045
+        },
+        {
+          "term": "shoes",
+          "weight": 0.0442
+        },
+        {
+          "term": "textiles",
+          "weight": 0.0432
+        },
+        {
+          "term": "graphic designer",
+          "weight": 0.0432
+        },
+        {
+          "term": "trim",
+          "weight": 0.0429
+        },
+        {
+          "term": "plm",
+          "weight": 0.0427
+        },
+        {
+          "term": "designer designed",
+          "weight": 0.0426
+        },
+        {
+          "term": "merchandiser",
+          "weight": 0.0416
+        },
+        {
+          "term": "palette",
+          "weight": 0.0414
+        },
+        {
+          "term": "technical design",
+          "weight": 0.0411
+        },
+        {
+          "term": "finished goods",
+          "weight": 0.0404
+        },
+        {
+          "term": "swim",
+          "weight": 0.0404
+        },
+        {
+          "term": "sketches",
+          "weight": 0.0404
+        },
+        {
+          "term": "key holder",
+          "weight": 0.0396
+        },
+        {
+          "term": "creative director",
+          "weight": 0.0391
+        },
+        {
+          "term": "fitting",
+          "weight": 0.0388
+        },
+        {
+          "term": "influencers",
+          "weight": 0.0385
+        },
+        {
+          "term": "wip",
+          "weight": 0.0385
+        },
+        {
+          "term": "issue receipts",
+          "weight": 0.0385
+        },
+        {
+          "term": "store management",
+          "weight": 0.0383
+        },
+        {
+          "term": "monitored sales",
+          "weight": 0.0379
+        },
+        {
+          "term": "freelance",
+          "weight": 0.0376
+        },
+        {
+          "term": "visual merchandising",
+          "weight": 0.037
+        },
+        {
+          "term": "fine arts",
+          "weight": 0.037
+        },
+        {
+          "term": "mills",
+          "weight": 0.037
+        },
+        {
+          "term": "textile",
+          "weight": 0.0368
+        },
+        {
+          "term": "production process",
+          "weight": 0.0368
+        },
+        {
+          "term": "celebrity",
+          "weight": 0.0368
+        },
+        {
+          "term": "jewelry",
+          "weight": 0.0368
+        },
+        {
+          "term": "payment cash",
+          "weight": 0.0365
+        },
+        {
+          "term": "drawers making",
+          "weight": 0.0361
+        },
+        {
+          "term": "private label",
+          "weight": 0.036
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 38,
+          "samples": 24
+        },
+        {
+          "coverage": 0.15,
+          "score": 56,
+          "samples": 34
+        },
+        {
+          "coverage": 0.3,
+          "score": 74,
+          "samples": 24
+        },
+        {
+          "coverage": 0.5,
+          "score": 88,
+          "samples": 15
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "21807211",
+          "title": "APPAREL SALES ASSOCIATE/CASHIER",
+          "words": 757
+        },
+        {
+          "id": "15535408",
+          "title": "APPAREL ZONE SUPERVISOR",
+          "words": 651
+        }
+      ]
+    },
+    "ARTS": {
+      "samples": 103,
+      "avgWords": 748,
+      "medianWords": 717,
+      "p25Words": 592,
+      "p75Words": 935,
+      "metricsRate": 59,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 99,
+        "Skills": 98,
+        "Certifications": 18
+      },
+      "requiredSkills": [
+        "Arts",
+        "Sales",
+        "Customer Service",
+        "Excel",
+        "Teaching",
+        "Instruction",
+        "Marketing",
+        "Microsoft Office",
+        "Research",
+        "Academic",
+        "Microsoft Word",
+        "PowerPoint",
+        "Progress",
+        "Basic",
+        "Leadership",
+        "Reading",
+        "English",
+        "Budget",
+        "Database",
+        "Scheduling",
+        "Workshops",
+        "Inventory",
+        "Teacher",
+        "Filing",
+        "Materials",
+        "Art",
+        "Contracts",
+        "Time Management"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "arts teacher",
+          "weight": 0.0874
+        },
+        {
+          "term": "art education",
+          "weight": 0.0668
+        },
+        {
+          "term": "language arts",
+          "weight": 0.0658
+        },
+        {
+          "term": "martial arts",
+          "weight": 0.0595
+        },
+        {
+          "term": "martial",
+          "weight": 0.0548
+        },
+        {
+          "term": "performing arts",
+          "weight": 0.0531
+        },
+        {
+          "term": "visual arts",
+          "weight": 0.0524
+        },
+        {
+          "term": "education association",
+          "weight": 0.0517
+        },
+        {
+          "term": "ballet",
+          "weight": 0.051
+        },
+        {
+          "term": "dance",
+          "weight": 0.0503
+        },
+        {
+          "term": "teacher august",
+          "weight": 0.0502
+        },
+        {
+          "term": "vocal",
+          "weight": 0.0495
+        },
+        {
+          "term": "theater arts",
+          "weight": 0.0486
+        },
+        {
+          "term": "culinary arts",
+          "weight": 0.047
+        },
+        {
+          "term": "iep",
+          "weight": 0.0457
+        },
+        {
+          "term": "filemaker",
+          "weight": 0.0446
+        },
+        {
+          "term": "fine arts",
+          "weight": 0.044
+        },
+        {
+          "term": "assay",
+          "weight": 0.0439
+        },
+        {
+          "term": "grade teacher",
+          "weight": 0.0439
+        },
+        {
+          "term": "student performance",
+          "weight": 0.0433
+        },
+        {
+          "term": "social studies",
+          "weight": 0.0431
+        },
+        {
+          "term": "differentiated instruction",
+          "weight": 0.0419
+        },
+        {
+          "term": "shipboard",
+          "weight": 0.0419
+        },
+        {
+          "term": "teacher january",
+          "weight": 0.0419
+        },
+        {
+          "term": "differentiated",
+          "weight": 0.0412
+        },
+        {
+          "term": "artwork",
+          "weight": 0.0407
+        },
+        {
+          "term": "common core",
+          "weight": 0.0407
+        },
+        {
+          "term": "sixth",
+          "weight": 0.0407
+        },
+        {
+          "term": "english language",
+          "weight": 0.0404
+        },
+        {
+          "term": "student engagement",
+          "weight": 0.0403
+        },
+        {
+          "term": "teaching methods",
+          "weight": 0.0403
+        },
+        {
+          "term": "creative writing",
+          "weight": 0.0399
+        },
+        {
+          "term": "treatment plans",
+          "weight": 0.0399
+        },
+        {
+          "term": "classroom management",
+          "weight": 0.0395
+        },
+        {
+          "term": "marketing automation",
+          "weight": 0.039
+        },
+        {
+          "term": "arts education",
+          "weight": 0.0388
+        },
+        {
+          "term": "oakland",
+          "weight": 0.0386
+        },
+        {
+          "term": "musical",
+          "weight": 0.0383
+        },
+        {
+          "term": "gallery",
+          "weight": 0.0383
+        },
+        {
+          "term": "theater",
+          "weight": 0.0382
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 28.07,
+          "samples": 55
+        },
+        {
+          "coverage": 0.13,
+          "score": 37.57,
+          "samples": 46
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "31273413",
+          "title": "ARTS EDUCATOR",
+          "words": 635
+        },
+        {
+          "id": "12386670",
+          "title": "ARTS INSTRUCTOR",
+          "words": 835
+        }
+      ]
+    },
+    "AUTOMOBILE": {
+      "samples": 36,
+      "avgWords": 777,
+      "medianWords": 724,
+      "p25Words": 595,
+      "p75Words": 853,
+      "metricsRate": 61,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 100,
+        "Certifications": 11
+      },
+      "requiredSkills": [
+        "Sales",
+        "Customer Service",
+        "Phone",
+        "Call Center",
+        "Excel",
+        "Insurance",
+        "Contracts",
+        "Scheduling",
+        "Database",
+        "Financial",
+        "Personnel",
+        "Credit",
+        "PowerPoint",
+        "Police",
+        "Supervision",
+        "MS Office",
+        "Delivery",
+        "Leadership",
+        "Data Entry",
+        "Telephone",
+        "Inventory",
+        "Coaching",
+        "Marketing",
+        "Managing",
+        "Profit",
+        "Purchasing",
+        "Budget",
+        "Retail"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "tibco",
+          "weight": 0.1396
+        },
+        {
+          "term": "mdm",
+          "weight": 0.1248
+        },
+        {
+          "term": "cim",
+          "weight": 0.1155
+        },
+        {
+          "term": "datastage",
+          "weight": 0.1075
+        },
+        {
+          "term": "etl",
+          "weight": 0.0762
+        },
+        {
+          "term": "activities performed",
+          "weight": 0.0657
+        },
+        {
+          "term": "mechanical design",
+          "weight": 0.0628
+        },
+        {
+          "term": "automobile",
+          "weight": 0.0612
+        },
+        {
+          "term": "adjuster",
+          "weight": 0.0561
+        },
+        {
+          "term": "investigator",
+          "weight": 0.056
+        },
+        {
+          "term": "robot",
+          "weight": 0.0546
+        },
+        {
+          "term": "master data",
+          "weight": 0.0543
+        },
+        {
+          "term": "aircraft maintenance",
+          "weight": 0.0537
+        },
+        {
+          "term": "development consultant",
+          "weight": 0.0511
+        },
+        {
+          "term": "reserves",
+          "weight": 0.0511
+        },
+        {
+          "term": "aaa",
+          "weight": 0.0509
+        },
+        {
+          "term": "ems",
+          "weight": 0.0502
+        },
+        {
+          "term": "airlines",
+          "weight": 0.0494
+        },
+        {
+          "term": "fraud",
+          "weight": 0.0488
+        },
+        {
+          "term": "organization development",
+          "weight": 0.0486
+        },
+        {
+          "term": "struts",
+          "weight": 0.0481
+        },
+        {
+          "term": "settlements",
+          "weight": 0.0478
+        },
+        {
+          "term": "yrs",
+          "weight": 0.0475
+        },
+        {
+          "term": "sheet accounts",
+          "weight": 0.0472
+        },
+        {
+          "term": "aircraft",
+          "weight": 0.0471
+        },
+        {
+          "term": "claim",
+          "weight": 0.0463
+        },
+        {
+          "term": "emergency management",
+          "weight": 0.0461
+        },
+        {
+          "term": "apache",
+          "weight": 0.0455
+        },
+        {
+          "term": "architecture",
+          "weight": 0.0452
+        },
+        {
+          "term": "criminal justice",
+          "weight": 0.0451
+        },
+        {
+          "term": "atm",
+          "weight": 0.044
+        },
+        {
+          "term": "systems analyst",
+          "weight": 0.044
+        },
+        {
+          "term": "member service",
+          "weight": 0.0439
+        },
+        {
+          "term": "edi",
+          "weight": 0.0438
+        },
+        {
+          "term": "witnesses",
+          "weight": 0.0438
+        },
+        {
+          "term": "shell",
+          "weight": 0.0438
+        },
+        {
+          "term": "injury",
+          "weight": 0.0432
+        },
+        {
+          "term": "insured",
+          "weight": 0.043
+        },
+        {
+          "term": "architect",
+          "weight": 0.0425
+        },
+        {
+          "term": "sql server",
+          "weight": 0.042
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 18.56,
+          "samples": 14
+        },
+        {
+          "coverage": 0.13,
+          "score": 29.79,
+          "samples": 22
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "11797122",
+          "title": "AUTOMOBILE TRANSPORTER",
+          "words": 960
+        },
+        {
+          "id": "28790806",
+          "title": "DATASTAGE ETL DEVELOPER",
+          "words": 896
+        }
+      ]
+    },
+    "AVIATION": {
+      "samples": 117,
+      "avgWords": 769,
+      "medianWords": 746,
+      "p25Words": 617,
+      "p75Words": 895,
+      "metricsRate": 72,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 96,
+        "Certifications": 17
+      },
+      "requiredSkills": [
+        "Excel",
+        "Personnel",
+        "Inventory",
+        "Logistics",
+        "Customer Service",
+        "Research",
+        "Troubleshooting",
+        "PowerPoint",
+        "Materials",
+        "Sales",
+        "Inspection",
+        "Scheduling",
+        "Navy",
+        "Organizational",
+        "Government",
+        "Managing",
+        "Supervisor",
+        "Weapons",
+        "Microsoft Office",
+        "Database",
+        "Quality Assurance",
+        "Budget",
+        "Shipping",
+        "Delivery",
+        "Leadership",
+        "Procurement",
+        "Receiving",
+        "Basic"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "aviation supply",
+          "weight": 0.0732
+        },
+        {
+          "term": "flight test",
+          "weight": 0.0702
+        },
+        {
+          "term": "esoh",
+          "weight": 0.0688
+        },
+        {
+          "term": "army aviation",
+          "weight": 0.0681
+        },
+        {
+          "term": "helicopters",
+          "weight": 0.0656
+        },
+        {
+          "term": "aviation safety",
+          "weight": 0.0656
+        },
+        {
+          "term": "ordnance",
+          "weight": 0.0643
+        },
+        {
+          "term": "ammunition",
+          "weight": 0.0609
+        },
+        {
+          "term": "naval aviation",
+          "weight": 0.0588
+        },
+        {
+          "term": "aviation maintenance",
+          "weight": 0.0577
+        },
+        {
+          "term": "aeronautical",
+          "weight": 0.0557
+        },
+        {
+          "term": "aircraft maintenance",
+          "weight": 0.0529
+        },
+        {
+          "term": "aeronautical university",
+          "weight": 0.0527
+        },
+        {
+          "term": "aircrew",
+          "weight": 0.052
+        },
+        {
+          "term": "aeronautics",
+          "weight": 0.052
+        },
+        {
+          "term": "airframe",
+          "weight": 0.052
+        },
+        {
+          "term": "aviation",
+          "weight": 0.0509
+        },
+        {
+          "term": "test equipment",
+          "weight": 0.0486
+        },
+        {
+          "term": "corrosion",
+          "weight": 0.0483
+        },
+        {
+          "term": "squadron",
+          "weight": 0.0479
+        },
+        {
+          "term": "avionics",
+          "weight": 0.0473
+        },
+        {
+          "term": "naval",
+          "weight": 0.0469
+        },
+        {
+          "term": "radiological",
+          "weight": 0.0457
+        },
+        {
+          "term": "petty officer",
+          "weight": 0.0452
+        },
+        {
+          "term": "aircraft",
+          "weight": 0.045
+        },
+        {
+          "term": "airfield",
+          "weight": 0.0446
+        },
+        {
+          "term": "gun",
+          "weight": 0.0439
+        },
+        {
+          "term": "helicopter",
+          "weight": 0.0439
+        },
+        {
+          "term": "sailors",
+          "weight": 0.0439
+        },
+        {
+          "term": "scheduled unscheduled",
+          "weight": 0.0432
+        },
+        {
+          "term": "shipboard",
+          "weight": 0.0427
+        },
+        {
+          "term": "unscheduled",
+          "weight": 0.0423
+        },
+        {
+          "term": "support equipment",
+          "weight": 0.0418
+        },
+        {
+          "term": "systems engineering",
+          "weight": 0.0413
+        },
+        {
+          "term": "oscilloscopes",
+          "weight": 0.0412
+        },
+        {
+          "term": "valued million",
+          "weight": 0.0412
+        },
+        {
+          "term": "brigade",
+          "weight": 0.0411
+        },
+        {
+          "term": "contact supervisor",
+          "weight": 0.0408
+        },
+        {
+          "term": "faa",
+          "weight": 0.0405
+        },
+        {
+          "term": "navy marine",
+          "weight": 0.0403
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 32.2,
+          "samples": 71
+        },
+        {
+          "coverage": 0.13,
+          "score": 46.48,
+          "samples": 42
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "69458502",
+          "title": "AVIATION ENGINEER",
+          "words": 748
+        },
+        {
+          "id": "82738323",
+          "title": "AVIATION MECHANIC",
+          "words": 357
+        }
+      ]
+    },
+    "BANKING": {
+      "samples": 115,
+      "avgWords": 779,
+      "medianWords": 720,
+      "p25Words": 634,
+      "p75Words": 897,
+      "metricsRate": 83,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 11
+      },
+      "requiredSkills": [
+        "Sales",
+        "Financial",
+        "Banking",
+        "Credit",
+        "Excel",
+        "Customer Service",
+        "PowerPoint",
+        "Marketing",
+        "Budget",
+        "Reporting",
+        "Market",
+        "Retail",
+        "Database",
+        "Managing",
+        "Research",
+        "Leadership",
+        "Real Estate",
+        "Project Management",
+        "Delivery",
+        "Coaching",
+        "Finance",
+        "Accounting",
+        "Closing",
+        "Strategic",
+        "Insurance",
+        "Pricing",
+        "SQL",
+        "Funds"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "bb",
+          "weight": 0.0701
+        },
+        {
+          "term": "banking center",
+          "weight": 0.0609
+        },
+        {
+          "term": "treasury management",
+          "weight": 0.0606
+        },
+        {
+          "term": "mortgage banking",
+          "weight": 0.0591
+        },
+        {
+          "term": "business banking",
+          "weight": 0.055
+        },
+        {
+          "term": "investment banking",
+          "weight": 0.0537
+        },
+        {
+          "term": "credit risk",
+          "weight": 0.0535
+        },
+        {
+          "term": "commercial lending",
+          "weight": 0.053
+        },
+        {
+          "term": "hsbc",
+          "weight": 0.0519
+        },
+        {
+          "term": "teradata",
+          "weight": 0.05
+        },
+        {
+          "term": "loss mitigation",
+          "weight": 0.047
+        },
+        {
+          "term": "banker",
+          "weight": 0.047
+        },
+        {
+          "term": "mortgage loan",
+          "weight": 0.0457
+        },
+        {
+          "term": "private equity",
+          "weight": 0.0442
+        },
+        {
+          "term": "aml",
+          "weight": 0.0436
+        },
+        {
+          "term": "db2",
+          "weight": 0.0418
+        },
+        {
+          "term": "chase",
+          "weight": 0.0414
+        },
+        {
+          "term": "treasury",
+          "weight": 0.0403
+        },
+        {
+          "term": "quality center",
+          "weight": 0.0402
+        },
+        {
+          "term": "bankers",
+          "weight": 0.04
+        },
+        {
+          "term": "relationship manager",
+          "weight": 0.0392
+        },
+        {
+          "term": "personal banker",
+          "weight": 0.039
+        },
+        {
+          "term": "mortgage",
+          "weight": 0.0381
+        },
+        {
+          "term": "bank products",
+          "weight": 0.0378
+        },
+        {
+          "term": "online banking",
+          "weight": 0.0377
+        },
+        {
+          "term": "wells fargo",
+          "weight": 0.0377
+        },
+        {
+          "term": "fargo",
+          "weight": 0.0377
+        },
+        {
+          "term": "atm",
+          "weight": 0.0371
+        },
+        {
+          "term": "cash management",
+          "weight": 0.0365
+        },
+        {
+          "term": "wealth management",
+          "weight": 0.0362
+        },
+        {
+          "term": "arbitration",
+          "weight": 0.0362
+        },
+        {
+          "term": "fitness center",
+          "weight": 0.0359
+        },
+        {
+          "term": "tellers",
+          "weight": 0.0357
+        },
+        {
+          "term": "financial needs",
+          "weight": 0.0354
+        },
+        {
+          "term": "derivatives",
+          "weight": 0.0353
+        },
+        {
+          "term": "financial analysis",
+          "weight": 0.0352
+        },
+        {
+          "term": "sdlc",
+          "weight": 0.0351
+        },
+        {
+          "term": "test cases",
+          "weight": 0.0351
+        },
+        {
+          "term": "retail banking",
+          "weight": 0.035
+        },
+        {
+          "term": "cobol",
+          "weight": 0.0347
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 40.49,
+          "samples": 31
+        },
+        {
+          "coverage": 0.12,
+          "score": 52.1,
+          "samples": 75
+        },
+        {
+          "coverage": 0.21,
+          "score": 66.36,
+          "samples": 8
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "74552449",
+          "title": "BANKING",
+          "words": 363
+        },
+        {
+          "id": "77156708",
+          "title": "BANKING OFFICER",
+          "words": 862
+        }
+      ]
+    },
+    "BPO": {
+      "samples": 22,
+      "avgWords": 952,
+      "medianWords": 857,
+      "p25Words": 682,
+      "p75Words": 1101,
+      "metricsRate": 86,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 100,
+        "Certifications": 14
+      },
+      "requiredSkills": [
+        "Sales",
+        "Customer Service",
+        "Leadership",
+        "Network",
+        "Microsoft Office",
+        "Financial",
+        "Reporting",
+        "Troubleshooting",
+        "Customer Satisfaction",
+        "Marketing",
+        "Recruiting",
+        "Filing",
+        "Quality Assurance",
+        "Technical Support",
+        "PowerPoint",
+        "Excel",
+        "Process Improvement",
+        "Forms",
+        "Hiring",
+        "Director",
+        "Enterprise",
+        "Performance Management",
+        "Strategy",
+        "Organizational Skills",
+        "Scheduling",
+        "Vendor Management",
+        "SAP",
+        "English"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "bpo",
+          "weight": 0.105
+        },
+        {
+          "term": "onshore",
+          "weight": 0.0697
+        },
+        {
+          "term": "firewalls",
+          "weight": 0.0671
+        },
+        {
+          "term": "test cases",
+          "weight": 0.0669
+        },
+        {
+          "term": "network engineer",
+          "weight": 0.0627
+        },
+        {
+          "term": "accruals",
+          "weight": 0.0624
+        },
+        {
+          "term": "sla",
+          "weight": 0.0623
+        },
+        {
+          "term": "cisco",
+          "weight": 0.0614
+        },
+        {
+          "term": "fp",
+          "weight": 0.0613
+        },
+        {
+          "term": "key achievements",
+          "weight": 0.0597
+        },
+        {
+          "term": "taking care",
+          "weight": 0.0597
+        },
+        {
+          "term": "attrition",
+          "weight": 0.0597
+        },
+        {
+          "term": "team leaders",
+          "weight": 0.0593
+        },
+        {
+          "term": "integration testing",
+          "weight": 0.0591
+        },
+        {
+          "term": "ccna",
+          "weight": 0.0591
+        },
+        {
+          "term": "cisco certified",
+          "weight": 0.0579
+        },
+        {
+          "term": "switches routers",
+          "weight": 0.0574
+        },
+        {
+          "term": "incident management",
+          "weight": 0.0567
+        },
+        {
+          "term": "towers",
+          "weight": 0.0566
+        },
+        {
+          "term": "cincinnati",
+          "weight": 0.0565
+        },
+        {
+          "term": "menu planning",
+          "weight": 0.0559
+        },
+        {
+          "term": "escrow",
+          "weight": 0.0558
+        },
+        {
+          "term": "routers",
+          "weight": 0.0552
+        },
+        {
+          "term": "mortgage",
+          "weight": 0.0545
+        },
+        {
+          "term": "switches",
+          "weight": 0.0543
+        },
+        {
+          "term": "usd",
+          "weight": 0.054
+        },
+        {
+          "term": "escalations",
+          "weight": 0.0539
+        },
+        {
+          "term": "outsourcing",
+          "weight": 0.0515
+        },
+        {
+          "term": "sql server",
+          "weight": 0.0515
+        },
+        {
+          "term": "provisioning",
+          "weight": 0.0515
+        },
+        {
+          "term": "vpn",
+          "weight": 0.0512
+        },
+        {
+          "term": "direct sales",
+          "weight": 0.0512
+        },
+        {
+          "term": "computer hardware",
+          "weight": 0.0512
+        },
+        {
+          "term": "dell",
+          "weight": 0.0512
+        },
+        {
+          "term": "athletics",
+          "weight": 0.051
+        },
+        {
+          "term": "software testing",
+          "weight": 0.051
+        },
+        {
+          "term": "merck",
+          "weight": 0.0507
+        },
+        {
+          "term": "lan",
+          "weight": 0.0505
+        },
+        {
+          "term": "network management",
+          "weight": 0.0505
+        },
+        {
+          "term": "dhcp",
+          "weight": 0.0503
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 42.98,
+          "samples": 6
+        },
+        {
+          "coverage": 0.14,
+          "score": 54.03,
+          "samples": 14
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "79261033",
+          "title": "DIRECTOR OF OPERATIONS, BPO",
+          "words": 622
+        },
+        {
+          "id": "16492045",
+          "title": "BPO TEAM LEADER",
+          "words": 730
+        }
+      ]
+    },
+    "BUSINESS-DEVELOPMENT": {
+      "samples": 119,
+      "avgWords": 755,
+      "medianWords": 719,
+      "p25Words": 615,
+      "p75Words": 907,
+      "metricsRate": 87,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 98,
+        "Skills": 95,
+        "Certifications": 9
+      },
+      "requiredSkills": [
+        "Sales",
+        "Marketing",
+        "Business Development",
+        "Market",
+        "Budget",
+        "Strategic",
+        "Excel",
+        "Customer Service",
+        "Contracts",
+        "Presentations",
+        "Research",
+        "Leadership",
+        "Advertising",
+        "Managing",
+        "Networking",
+        "Strategy",
+        "Selling",
+        "Network",
+        "Inventory",
+        "Financial",
+        "Pricing",
+        "PowerPoint",
+        "Delivery",
+        "Email",
+        "Cold Calling",
+        "Director",
+        "Forecasting",
+        "CRM"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "martin county",
+          "weight": 0.0714
+        },
+        {
+          "term": "palm beach",
+          "weight": 0.054
+        },
+        {
+          "term": "director business",
+          "weight": 0.0508
+        },
+        {
+          "term": "technical sales",
+          "weight": 0.0506
+        },
+        {
+          "term": "development representative",
+          "weight": 0.0461
+        },
+        {
+          "term": "kraft",
+          "weight": 0.041
+        },
+        {
+          "term": "lead generation",
+          "weight": 0.0409
+        },
+        {
+          "term": "country club",
+          "weight": 0.0405
+        },
+        {
+          "term": "development consultant",
+          "weight": 0.0401
+        },
+        {
+          "term": "sales quota",
+          "weight": 0.0393
+        },
+        {
+          "term": "experience business",
+          "weight": 0.0385
+        },
+        {
+          "term": "sales cycle",
+          "weight": 0.0384
+        },
+        {
+          "term": "decision makers",
+          "weight": 0.0383
+        },
+        {
+          "term": "development director",
+          "weight": 0.038
+        },
+        {
+          "term": "development manager",
+          "weight": 0.0379
+        },
+        {
+          "term": "development executive",
+          "weight": 0.0376
+        },
+        {
+          "term": "international sales",
+          "weight": 0.0375
+        },
+        {
+          "term": "dealership",
+          "weight": 0.037
+        },
+        {
+          "term": "senior account",
+          "weight": 0.037
+        },
+        {
+          "term": "bay area",
+          "weight": 0.037
+        },
+        {
+          "term": "account sales",
+          "weight": 0.0363
+        },
+        {
+          "term": "martin",
+          "weight": 0.0358
+        },
+        {
+          "term": "assigned territory",
+          "weight": 0.0357
+        },
+        {
+          "term": "sales plan",
+          "weight": 0.0353
+        },
+        {
+          "term": "referral sources",
+          "weight": 0.0353
+        },
+        {
+          "term": "lexisnexis",
+          "weight": 0.0352
+        },
+        {
+          "term": "quota",
+          "weight": 0.0352
+        },
+        {
+          "term": "palm",
+          "weight": 0.035
+        },
+        {
+          "term": "sales strategy",
+          "weight": 0.0348
+        },
+        {
+          "term": "strategic partnerships",
+          "weight": 0.0344
+        },
+        {
+          "term": "territory sales",
+          "weight": 0.0343
+        },
+        {
+          "term": "chip",
+          "weight": 0.0342
+        },
+        {
+          "term": "developed sales",
+          "weight": 0.0342
+        },
+        {
+          "term": "consultative sales",
+          "weight": 0.0342
+        },
+        {
+          "term": "selling techniques",
+          "weight": 0.0339
+        },
+        {
+          "term": "strategic sales",
+          "weight": 0.0333
+        },
+        {
+          "term": "makers",
+          "weight": 0.0332
+        },
+        {
+          "term": "sales territory",
+          "weight": 0.0332
+        },
+        {
+          "term": "existing accounts",
+          "weight": 0.0332
+        },
+        {
+          "term": "ballet",
+          "weight": 0.033
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 55.38,
+          "samples": 13
+        },
+        {
+          "coverage": 0.14,
+          "score": 66.34,
+          "samples": 47
+        },
+        {
+          "coverage": 0.23,
+          "score": 72.81,
+          "samples": 45
+        },
+        {
+          "coverage": 0.31,
+          "score": 78.55,
+          "samples": 15
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "65708020",
+          "title": "BUSINESS DEVELOPMENT",
+          "words": 851
+        },
+        {
+          "id": "13080868",
+          "title": "BUSINESS DEVELOPMENT",
+          "words": 658
+        }
+      ]
+    },
+    "CHEF": {
+      "samples": 118,
+      "avgWords": 768,
+      "medianWords": 740,
+      "p25Words": 612,
+      "p75Words": 872,
+      "metricsRate": 65,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 96,
+        "Certifications": 10
+      },
+      "requiredSkills": [
+        "Inventory",
+        "Sales",
+        "Purchasing",
+        "Cooking",
+        "Customer Service",
+        "Scheduling",
+        "Excel",
+        "Marketing",
+        "Budget",
+        "Retail",
+        "Leadership",
+        "Inventory Control",
+        "Hiring",
+        "Personnel",
+        "PowerPoint",
+        "Managing",
+        "Market",
+        "Cost Control",
+        "Budgeting",
+        "Special Events",
+        "Pricing",
+        "Receiving",
+        "Financial",
+        "Supervision",
+        "Delivery",
+        "Spanish",
+        "Customer Satisfaction",
+        "Profit"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "executive chef",
+          "weight": 0.082
+        },
+        {
+          "term": "sous",
+          "weight": 0.0767
+        },
+        {
+          "term": "sous chef",
+          "weight": 0.0741
+        },
+        {
+          "term": "culinary arts",
+          "weight": 0.0681
+        },
+        {
+          "term": "arts culinary",
+          "weight": 0.0654
+        },
+        {
+          "term": "cuisine",
+          "weight": 0.0645
+        },
+        {
+          "term": "menu development",
+          "weight": 0.0639
+        },
+        {
+          "term": "pastry",
+          "weight": 0.0629
+        },
+        {
+          "term": "executive sous",
+          "weight": 0.061
+        },
+        {
+          "term": "line chef",
+          "weight": 0.061
+        },
+        {
+          "term": "producing food",
+          "weight": 0.061
+        },
+        {
+          "term": "chef current",
+          "weight": 0.0604
+        },
+        {
+          "term": "items consistently",
+          "weight": 0.0604
+        },
+        {
+          "term": "reduced food",
+          "weight": 0.0604
+        },
+        {
+          "term": "cuisines",
+          "weight": 0.0604
+        },
+        {
+          "term": "managed kitchen",
+          "weight": 0.0602
+        },
+        {
+          "term": "staff producing",
+          "weight": 0.0597
+        },
+        {
+          "term": "compliance recipes",
+          "weight": 0.0597
+        },
+        {
+          "term": "portioning cooking",
+          "weight": 0.0597
+        },
+        {
+          "term": "recipes portioning",
+          "weight": 0.0597
+        },
+        {
+          "term": "consistently compliance",
+          "weight": 0.0597
+        },
+        {
+          "term": "portion cost",
+          "weight": 0.0597
+        },
+        {
+          "term": "cooking waste",
+          "weight": 0.059
+        },
+        {
+          "term": "tasted smelled",
+          "weight": 0.059
+        },
+        {
+          "term": "smelled",
+          "weight": 0.059
+        },
+        {
+          "term": "proper food",
+          "weight": 0.0585
+        },
+        {
+          "term": "demand patterns",
+          "weight": 0.0582
+        },
+        {
+          "term": "adjusted hourly",
+          "weight": 0.0582
+        },
+        {
+          "term": "patterns budget",
+          "weight": 0.0582
+        },
+        {
+          "term": "high food",
+          "weight": 0.0582
+        },
+        {
+          "term": "hourly schedules",
+          "weight": 0.0582
+        },
+        {
+          "term": "sushi",
+          "weight": 0.0579
+        },
+        {
+          "term": "menu planning",
+          "weight": 0.0575
+        },
+        {
+          "term": "head chef",
+          "weight": 0.057
+        },
+        {
+          "term": "banquets",
+          "weight": 0.0564
+        },
+        {
+          "term": "food cost",
+          "weight": 0.0558
+        },
+        {
+          "term": "pastry chef",
+          "weight": 0.0551
+        },
+        {
+          "term": "waste control",
+          "weight": 0.0551
+        },
+        {
+          "term": "handling methods",
+          "weight": 0.0551
+        },
+        {
+          "term": "cooks",
+          "weight": 0.0551
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 58.57,
+          "samples": 17
+        },
+        {
+          "coverage": 0.15,
+          "score": 65.64,
+          "samples": 62
+        },
+        {
+          "coverage": 0.24,
+          "score": 79.31,
+          "samples": 30
+        },
+        {
+          "coverage": 0.33,
+          "score": 87.71,
+          "samples": 9
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "15180322",
+          "title": "CHEF",
+          "words": 1023
+        },
+        {
+          "id": "24221960",
+          "title": "CHEF",
+          "words": 485
+        }
+      ]
+    },
+    "CONSTRUCTION": {
+      "samples": 112,
+      "avgWords": 826,
+      "medianWords": 758,
+      "p25Words": 625,
+      "p75Words": 967,
+      "metricsRate": 71,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 98,
+        "Skills": 95,
+        "Certifications": 21
+      },
+      "requiredSkills": [
+        "Materials",
+        "Excel",
+        "Budget",
+        "Project Management",
+        "Scheduling",
+        "Procurement",
+        "Progress",
+        "Contracts",
+        "Inspection",
+        "Personnel",
+        "Sales",
+        "AutoCAD",
+        "PowerPoint",
+        "Customer Service",
+        "Managing",
+        "Inventory",
+        "Marketing",
+        "Engineer",
+        "Supervision",
+        "HVAC",
+        "Budgeting",
+        "Supervisor",
+        "Painting",
+        "Reporting",
+        "Delivery",
+        "Estimating",
+        "Microsoft Project",
+        "First Aid"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "construction manager",
+          "weight": 0.0727
+        },
+        {
+          "term": "construction worker",
+          "weight": 0.0723
+        },
+        {
+          "term": "senior construction",
+          "weight": 0.0664
+        },
+        {
+          "term": "closeout documents",
+          "weight": 0.0648
+        },
+        {
+          "term": "por",
+          "weight": 0.0648
+        },
+        {
+          "term": "construction safety",
+          "weight": 0.0619
+        },
+        {
+          "term": "commercial construction",
+          "weight": 0.0607
+        },
+        {
+          "term": "paving",
+          "weight": 0.0601
+        },
+        {
+          "term": "plans specs",
+          "weight": 0.0595
+        },
+        {
+          "term": "construction project",
+          "weight": 0.0592
+        },
+        {
+          "term": "erection",
+          "weight": 0.0573
+        },
+        {
+          "term": "carpenter",
+          "weight": 0.0562
+        },
+        {
+          "term": "experience construction",
+          "weight": 0.0561
+        },
+        {
+          "term": "asphalt",
+          "weight": 0.0557
+        },
+        {
+          "term": "que",
+          "weight": 0.0543
+        },
+        {
+          "term": "general contractors",
+          "weight": 0.0543
+        },
+        {
+          "term": "general contractor",
+          "weight": 0.0541
+        },
+        {
+          "term": "contractor personnel",
+          "weight": 0.054
+        },
+        {
+          "term": "excavation",
+          "weight": 0.0513
+        },
+        {
+          "term": "project construction",
+          "weight": 0.0513
+        },
+        {
+          "term": "construction management",
+          "weight": 0.0506
+        },
+        {
+          "term": "building codes",
+          "weight": 0.0492
+        },
+        {
+          "term": "construction site",
+          "weight": 0.0492
+        },
+        {
+          "term": "valued million",
+          "weight": 0.048
+        },
+        {
+          "term": "osp",
+          "weight": 0.048
+        },
+        {
+          "term": "framing",
+          "weight": 0.048
+        },
+        {
+          "term": "construction administration",
+          "weight": 0.048
+        },
+        {
+          "term": "refinery",
+          "weight": 0.0471
+        },
+        {
+          "term": "subdivision",
+          "weight": 0.0466
+        },
+        {
+          "term": "concrete",
+          "weight": 0.0463
+        },
+        {
+          "term": "foreman",
+          "weight": 0.0459
+        },
+        {
+          "term": "pre-construction",
+          "weight": 0.0452
+        },
+        {
+          "term": "job sites",
+          "weight": 0.0451
+        },
+        {
+          "term": "masonry",
+          "weight": 0.0451
+        },
+        {
+          "term": "land development",
+          "weight": 0.0451
+        },
+        {
+          "term": "site safety",
+          "weight": 0.0447
+        },
+        {
+          "term": "plans specifications",
+          "weight": 0.0446
+        },
+        {
+          "term": "construction materials",
+          "weight": 0.0446
+        },
+        {
+          "term": "construction process",
+          "weight": 0.0442
+        },
+        {
+          "term": "subcontractor",
+          "weight": 0.0437
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 35.68,
+          "samples": 51
+        },
+        {
+          "coverage": 0.13,
+          "score": 55.37,
+          "samples": 57
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "10734870",
+          "title": "CONSTRUCTION",
+          "words": 686
+        },
+        {
+          "id": "71576860",
+          "title": "CONCRETE CONSTRUCTION",
+          "words": 657
+        }
+      ]
+    },
+    "CONSULTANT": {
+      "samples": 115,
+      "avgWords": 854,
+      "medianWords": 803,
+      "p25Words": 659,
+      "p75Words": 1037,
+      "metricsRate": 79,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 98,
+        "Certifications": 9
+      },
+      "requiredSkills": [
+        "Sales",
+        "Excel",
+        "Reporting",
+        "Database",
+        "Project Management",
+        "Managing",
+        "Financial",
+        "Consulting",
+        "Marketing",
+        "Budget",
+        "Network",
+        "Personnel",
+        "SQL",
+        "Market",
+        "Strategy",
+        "Oracle",
+        "Research",
+        "Accounting",
+        "Windows",
+        "Enterprise",
+        "Leadership",
+        "Strategic",
+        "Servers",
+        "IP",
+        "Inventory",
+        "Networking",
+        "Payroll",
+        "HTML"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "powerchart",
+          "weight": 0.0629
+        },
+        {
+          "term": "experience consultant",
+          "weight": 0.0622
+        },
+        {
+          "term": "reservoir",
+          "weight": 0.05
+        },
+        {
+          "term": "deloitte",
+          "weight": 0.0423
+        },
+        {
+          "term": "weblogic",
+          "weight": 0.041
+        },
+        {
+          "term": "drilling",
+          "weight": 0.0406
+        },
+        {
+          "term": "backup exec",
+          "weight": 0.0396
+        },
+        {
+          "term": "blackberry",
+          "weight": 0.0382
+        },
+        {
+          "term": "vms",
+          "weight": 0.0376
+        },
+        {
+          "term": "consultant professional",
+          "weight": 0.0371
+        },
+        {
+          "term": "netware",
+          "weight": 0.036
+        },
+        {
+          "term": "asc",
+          "weight": 0.036
+        },
+        {
+          "term": "aseptic",
+          "weight": 0.0357
+        },
+        {
+          "term": "cerner",
+          "weight": 0.0356
+        },
+        {
+          "term": "asp.net",
+          "weight": 0.0354
+        },
+        {
+          "term": "sql server",
+          "weight": 0.035
+        },
+        {
+          "term": "symantec",
+          "weight": 0.0348
+        },
+        {
+          "term": "sarbanes",
+          "weight": 0.0347
+        },
+        {
+          "term": "sarbanes oxley",
+          "weight": 0.0347
+        },
+        {
+          "term": "cisco certified",
+          "weight": 0.0347
+        },
+        {
+          "term": "media plan",
+          "weight": 0.0347
+        },
+        {
+          "term": "oxley",
+          "weight": 0.0347
+        },
+        {
+          "term": "sql queries",
+          "weight": 0.0335
+        },
+        {
+          "term": "novell",
+          "weight": 0.0334
+        },
+        {
+          "term": "consultant current",
+          "weight": 0.0332
+        },
+        {
+          "term": "gap analysis",
+          "weight": 0.0326
+        },
+        {
+          "term": "firewalls",
+          "weight": 0.0324
+        },
+        {
+          "term": "server sql",
+          "weight": 0.0324
+        },
+        {
+          "term": "switches routers",
+          "weight": 0.0324
+        },
+        {
+          "term": "sms",
+          "weight": 0.0324
+        },
+        {
+          "term": "sccm",
+          "weight": 0.0322
+        },
+        {
+          "term": "variance analysis",
+          "weight": 0.0322
+        },
+        {
+          "term": "communications strategy",
+          "weight": 0.0322
+        },
+        {
+          "term": "compounding",
+          "weight": 0.0322
+        },
+        {
+          "term": "mvc",
+          "weight": 0.0322
+        },
+        {
+          "term": "phr",
+          "weight": 0.0321
+        },
+        {
+          "term": "hyper-v",
+          "weight": 0.0319
+        },
+        {
+          "term": "desk support",
+          "weight": 0.0319
+        },
+        {
+          "term": "vpn",
+          "weight": 0.0315
+        },
+        {
+          "term": "websphere",
+          "weight": 0.0314
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 39.41,
+          "samples": 60
+        },
+        {
+          "coverage": 0.12,
+          "score": 49.9,
+          "samples": 54
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "27096471",
+          "title": "CONSULTANT",
+          "words": 690
+        },
+        {
+          "id": "15119529",
+          "title": "CONSULTANT",
+          "words": 946
+        }
+      ]
+    },
+    "DESIGNER": {
+      "samples": 107,
+      "avgWords": 706,
+      "medianWords": 701,
+      "p25Words": 416,
+      "p75Words": 865,
+      "metricsRate": 44,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 96,
+        "Certifications": 7
+      },
+      "requiredSkills": [
+        "Illustrator",
+        "Excel",
+        "Sales",
+        "Materials",
+        "Photoshop",
+        "Marketing",
+        "Designing",
+        "InDesign",
+        "3D",
+        "Presentations",
+        "AutoCAD",
+        "Customer Service",
+        "Budget",
+        "Layout",
+        "PowerPoint",
+        "Advertising",
+        "Art",
+        "HTML",
+        "Research",
+        "Adobe",
+        "Microsoft Office",
+        "Graphic",
+        "Direction",
+        "Basic",
+        "English",
+        "Posters",
+        "Color",
+        "Mechanical"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "graphic designer",
+          "weight": 0.0701
+        },
+        {
+          "term": "floral",
+          "weight": 0.0697
+        },
+        {
+          "term": "floral designer",
+          "weight": 0.0689
+        },
+        {
+          "term": "instructional designer",
+          "weight": 0.0662
+        },
+        {
+          "term": "designer current",
+          "weight": 0.0651
+        },
+        {
+          "term": "interior designer",
+          "weight": 0.0645
+        },
+        {
+          "term": "technical designer",
+          "weight": 0.0643
+        },
+        {
+          "term": "designer professional",
+          "weight": 0.0619
+        },
+        {
+          "term": "cad designer",
+          "weight": 0.0584
+        },
+        {
+          "term": "tim",
+          "weight": 0.0577
+        },
+        {
+          "term": "construction documents",
+          "weight": 0.0577
+        },
+        {
+          "term": "sketching",
+          "weight": 0.0562
+        },
+        {
+          "term": "space planning",
+          "weight": 0.0556
+        },
+        {
+          "term": "design concepts",
+          "weight": 0.0556
+        },
+        {
+          "term": "designer designed",
+          "weight": 0.0553
+        },
+        {
+          "term": "interior design",
+          "weight": 0.0525
+        },
+        {
+          "term": "mechanical designer",
+          "weight": 0.0517
+        },
+        {
+          "term": "human factors",
+          "weight": 0.051
+        },
+        {
+          "term": "autodesk",
+          "weight": 0.0494
+        },
+        {
+          "term": "inventor",
+          "weight": 0.0468
+        },
+        {
+          "term": "design intent",
+          "weight": 0.0467
+        },
+        {
+          "term": "art design",
+          "weight": 0.0467
+        },
+        {
+          "term": "microstation",
+          "weight": 0.0457
+        },
+        {
+          "term": "adobe indesign",
+          "weight": 0.0452
+        },
+        {
+          "term": "autodesk inventor",
+          "weight": 0.0452
+        },
+        {
+          "term": "banners",
+          "weight": 0.0451
+        },
+        {
+          "term": "design process",
+          "weight": 0.0441
+        },
+        {
+          "term": "garments",
+          "weight": 0.0441
+        },
+        {
+          "term": "art director",
+          "weight": 0.0441
+        },
+        {
+          "term": "building codes",
+          "weight": 0.0439
+        },
+        {
+          "term": "jewelry",
+          "weight": 0.0439
+        },
+        {
+          "term": "artwork",
+          "weight": 0.0437
+        },
+        {
+          "term": "garment",
+          "weight": 0.0437
+        },
+        {
+          "term": "drawings",
+          "weight": 0.0435
+        },
+        {
+          "term": "fittings",
+          "weight": 0.0431
+        },
+        {
+          "term": "autocad",
+          "weight": 0.0429
+        },
+        {
+          "term": "fine arts",
+          "weight": 0.0426
+        },
+        {
+          "term": "sketches",
+          "weight": 0.0426
+        },
+        {
+          "term": "freelance",
+          "weight": 0.0425
+        },
+        {
+          "term": "refinery",
+          "weight": 0.0425
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 14.94,
+          "samples": 55
+        },
+        {
+          "coverage": 0.14,
+          "score": 24.3,
+          "samples": 43
+        },
+        {
+          "coverage": 0.23,
+          "score": 44.4,
+          "samples": 8
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "37058472",
+          "title": "DESIGNER",
+          "words": 561
+        },
+        {
+          "id": "68240723",
+          "title": "DESIGNER",
+          "words": 547
+        }
+      ]
+    },
+    "DIGITAL-MEDIA": {
+      "samples": 96,
+      "avgWords": 764,
+      "medianWords": 722,
+      "p25Words": 520,
+      "p75Words": 881,
+      "metricsRate": 75,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 99,
+        "Skills": 97,
+        "Certifications": 5
+      },
+      "requiredSkills": [
+        "Marketing",
+        "Sales",
+        "Content",
+        "Budget",
+        "Strategy",
+        "Managing",
+        "Excel",
+        "Advertising",
+        "HTML",
+        "Research",
+        "Market",
+        "Photoshop",
+        "Project Management",
+        "Website",
+        "Email",
+        "Google Analytics",
+        "PowerPoint",
+        "Strategic",
+        "Inventory",
+        "Optimization",
+        "Presentations",
+        "Video",
+        "Illustrator",
+        "Reporting",
+        "Com",
+        "Microsoft Office",
+        "Agency",
+        "Marketing Strategies"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "marketing cloud",
+          "weight": 0.0593
+        },
+        {
+          "term": "experience digital",
+          "weight": 0.0559
+        },
+        {
+          "term": "video production",
+          "weight": 0.0546
+        },
+        {
+          "term": "media planning",
+          "weight": 0.0539
+        },
+        {
+          "term": "digital content",
+          "weight": 0.0537
+        },
+        {
+          "term": "media platforms",
+          "weight": 0.0502
+        },
+        {
+          "term": "media production",
+          "weight": 0.05
+        },
+        {
+          "term": "content creation",
+          "weight": 0.0496
+        },
+        {
+          "term": "nfl",
+          "weight": 0.0496
+        },
+        {
+          "term": "digital media",
+          "weight": 0.0492
+        },
+        {
+          "term": "animation",
+          "weight": 0.0472
+        },
+        {
+          "term": "digital marketing",
+          "weight": 0.0471
+        },
+        {
+          "term": "lead generation",
+          "weight": 0.0467
+        },
+        {
+          "term": "email marketing",
+          "weight": 0.0466
+        },
+        {
+          "term": "media campaigns",
+          "weight": 0.045
+        },
+        {
+          "term": "ppc",
+          "weight": 0.0448
+        },
+        {
+          "term": "instagram",
+          "weight": 0.0444
+        },
+        {
+          "term": "marketing social",
+          "weight": 0.0442
+        },
+        {
+          "term": "post production",
+          "weight": 0.0442
+        },
+        {
+          "term": "media strategy",
+          "weight": 0.0441
+        },
+        {
+          "term": "media plan",
+          "weight": 0.0439
+        },
+        {
+          "term": "media plans",
+          "weight": 0.0439
+        },
+        {
+          "term": "google analytics",
+          "weight": 0.0434
+        },
+        {
+          "term": "facebook instagram",
+          "weight": 0.0432
+        },
+        {
+          "term": "digital advertising",
+          "weight": 0.0425
+        },
+        {
+          "term": "seo",
+          "weight": 0.0423
+        },
+        {
+          "term": "hootsuite",
+          "weight": 0.041
+        },
+        {
+          "term": "media content",
+          "weight": 0.041
+        },
+        {
+          "term": "public information",
+          "weight": 0.0408
+        },
+        {
+          "term": "marketing automation",
+          "weight": 0.0408
+        },
+        {
+          "term": "adwords",
+          "weight": 0.0407
+        },
+        {
+          "term": "pinterest",
+          "weight": 0.0407
+        },
+        {
+          "term": "content marketing",
+          "weight": 0.0407
+        },
+        {
+          "term": "editorial",
+          "weight": 0.0407
+        },
+        {
+          "term": "copywriting",
+          "weight": 0.0403
+        },
+        {
+          "term": "sony",
+          "weight": 0.0402
+        },
+        {
+          "term": "programmatic",
+          "weight": 0.0402
+        },
+        {
+          "term": "followers",
+          "weight": 0.0398
+        },
+        {
+          "term": "media manager",
+          "weight": 0.0397
+        },
+        {
+          "term": "content content",
+          "weight": 0.0397
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 47.69,
+          "samples": 28
+        },
+        {
+          "coverage": 0.15,
+          "score": 49.17,
+          "samples": 51
+        },
+        {
+          "coverage": 0.24,
+          "score": 56.89,
+          "samples": 15
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "29915354",
+          "title": "DIGITAL MEDIA PRODUCER",
+          "words": 625
+        },
+        {
+          "id": "10515955",
+          "title": "DIGITAL MEDIA SALES CONSULTANT",
+          "words": 723
+        }
+      ]
+    },
+    "ENGINEERING": {
+      "samples": 118,
+      "avgWords": 815,
+      "medianWords": 758,
+      "p25Words": 620,
+      "p75Words": 939,
+      "metricsRate": 75,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 99,
+        "Skills": 96,
+        "Certifications": 14
+      },
+      "requiredSkills": [
+        "Materials",
+        "AutoCAD",
+        "Troubleshooting",
+        "Excel",
+        "C++",
+        "Microsoft Office",
+        "Hardware",
+        "Project Management",
+        "Functional",
+        "Mechanical",
+        "Inspection",
+        "Engineer",
+        "Progress",
+        "Scheduling",
+        "Research",
+        "Programming",
+        "Budget",
+        "Database",
+        "Personnel",
+        "Windows",
+        "PowerPoint",
+        "Network",
+        "MATLAB",
+        "Basic",
+        "Linux",
+        "Automation",
+        "CAD",
+        "Schematics"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "engineering intern",
+          "weight": 0.0793
+        },
+        {
+          "term": "nexio",
+          "weight": 0.0686
+        },
+        {
+          "term": "engineering technician",
+          "weight": 0.0642
+        },
+        {
+          "term": "engineering manager",
+          "weight": 0.0589
+        },
+        {
+          "term": "experience engineering",
+          "weight": 0.0585
+        },
+        {
+          "term": "vhf",
+          "weight": 0.0553
+        },
+        {
+          "term": "allen bradley",
+          "weight": 0.0553
+        },
+        {
+          "term": "wu",
+          "weight": 0.0537
+        },
+        {
+          "term": "cnc",
+          "weight": 0.0524
+        },
+        {
+          "term": "ansys",
+          "weight": 0.052
+        },
+        {
+          "term": "bradley",
+          "weight": 0.0514
+        },
+        {
+          "term": "json",
+          "weight": 0.0514
+        },
+        {
+          "term": "oscilloscopes",
+          "weight": 0.0502
+        },
+        {
+          "term": "maximo",
+          "weight": 0.0495
+        },
+        {
+          "term": "uscg",
+          "weight": 0.0488
+        },
+        {
+          "term": "test equipment",
+          "weight": 0.0481
+        },
+        {
+          "term": "engineering project",
+          "weight": 0.0472
+        },
+        {
+          "term": "plc",
+          "weight": 0.0468
+        },
+        {
+          "term": "robot",
+          "weight": 0.0464
+        },
+        {
+          "term": "playback",
+          "weight": 0.0463
+        },
+        {
+          "term": "thermal",
+          "weight": 0.046
+        },
+        {
+          "term": "manufacturing engineer",
+          "weight": 0.0456
+        },
+        {
+          "term": "process engineering",
+          "weight": 0.0456
+        },
+        {
+          "term": "spc",
+          "weight": 0.0456
+        },
+        {
+          "term": "labview",
+          "weight": 0.0451
+        },
+        {
+          "term": "design manufacturing",
+          "weight": 0.0449
+        },
+        {
+          "term": "industrial engineering",
+          "weight": 0.0446
+        },
+        {
+          "term": "failure analysis",
+          "weight": 0.0443
+        },
+        {
+          "term": "gd",
+          "weight": 0.0443
+        },
+        {
+          "term": "analyzers",
+          "weight": 0.0442
+        },
+        {
+          "term": "threads",
+          "weight": 0.0442
+        },
+        {
+          "term": "mechanical design",
+          "weight": 0.0435
+        },
+        {
+          "term": "doe",
+          "weight": 0.0435
+        },
+        {
+          "term": "shipboard",
+          "weight": 0.0432
+        },
+        {
+          "term": "robotics",
+          "weight": 0.0426
+        },
+        {
+          "term": "tooling",
+          "weight": 0.0426
+        },
+        {
+          "term": "intel",
+          "weight": 0.0424
+        },
+        {
+          "term": "statistical process",
+          "weight": 0.0424
+        },
+        {
+          "term": "generators",
+          "weight": 0.042
+        },
+        {
+          "term": "electrical systems",
+          "weight": 0.0416
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 16.54,
+          "samples": 72
+        },
+        {
+          "coverage": 0.12,
+          "score": 23.2,
+          "samples": 46
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "14206561",
+          "title": "ENGINEERING TECHNICIAN",
+          "words": 413
+        },
+        {
+          "id": "44624796",
+          "title": "ENGINEERING MANAGER",
+          "words": 437
+        }
+      ]
+    },
+    "FINANCE": {
+      "samples": 118,
+      "avgWords": 787,
+      "medianWords": 729,
+      "p25Words": 655,
+      "p75Words": 914,
+      "metricsRate": 77,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 98,
+        "Certifications": 11
+      },
+      "requiredSkills": [
+        "Financial",
+        "Accounting",
+        "Finance",
+        "Budget",
+        "Sales",
+        "Excel",
+        "Payroll",
+        "Reporting",
+        "Forecasting",
+        "Accounts Payable",
+        "General Ledger",
+        "Inventory",
+        "Credit",
+        "Financial Statements",
+        "TAX",
+        "Budgeting",
+        "Financial Reporting",
+        "Balance Sheet",
+        "Leadership",
+        "Director",
+        "Marketing",
+        "Managing",
+        "Personnel",
+        "Cash Flow",
+        "Contracts",
+        "Funds",
+        "QuickBooks",
+        "Microsoft Office"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "finance manager",
+          "weight": 0.0642
+        },
+        {
+          "term": "experience finance",
+          "weight": 0.0635
+        },
+        {
+          "term": "finance current",
+          "weight": 0.0582
+        },
+        {
+          "term": "trading floor",
+          "weight": 0.0566
+        },
+        {
+          "term": "finance director",
+          "weight": 0.0555
+        },
+        {
+          "term": "director finance",
+          "weight": 0.0544
+        },
+        {
+          "term": "variance analysis",
+          "weight": 0.0539
+        },
+        {
+          "term": "finance officer",
+          "weight": 0.0528
+        },
+        {
+          "term": "accrual",
+          "weight": 0.0509
+        },
+        {
+          "term": "finance professional",
+          "weight": 0.0507
+        },
+        {
+          "term": "merck",
+          "weight": 0.049
+        },
+        {
+          "term": "finance operations",
+          "weight": 0.048
+        },
+        {
+          "term": "bank reconciliation",
+          "weight": 0.0467
+        },
+        {
+          "term": "finance team",
+          "weight": 0.0458
+        },
+        {
+          "term": "public accountant",
+          "weight": 0.0453
+        },
+        {
+          "term": "certified public",
+          "weight": 0.0452
+        },
+        {
+          "term": "financial audits",
+          "weight": 0.0452
+        },
+        {
+          "term": "close process",
+          "weight": 0.0449
+        },
+        {
+          "term": "financial operations",
+          "weight": 0.0443
+        },
+        {
+          "term": "sarbanes oxley",
+          "weight": 0.0443
+        },
+        {
+          "term": "oxley",
+          "weight": 0.0443
+        },
+        {
+          "term": "essbase",
+          "weight": 0.0443
+        },
+        {
+          "term": "sarbanes",
+          "weight": 0.0443
+        },
+        {
+          "term": "balance sheet",
+          "weight": 0.0441
+        },
+        {
+          "term": "fp",
+          "weight": 0.0441
+        },
+        {
+          "term": "sheet bank",
+          "weight": 0.0437
+        },
+        {
+          "term": "dealership",
+          "weight": 0.0436
+        },
+        {
+          "term": "used car",
+          "weight": 0.0434
+        },
+        {
+          "term": "treasury management",
+          "weight": 0.0429
+        },
+        {
+          "term": "gaap",
+          "weight": 0.0428
+        },
+        {
+          "term": "accountancy",
+          "weight": 0.0427
+        },
+        {
+          "term": "gl",
+          "weight": 0.0421
+        },
+        {
+          "term": "account reconciliations",
+          "weight": 0.0415
+        },
+        {
+          "term": "funds general",
+          "weight": 0.0414
+        },
+        {
+          "term": "preparation financial",
+          "weight": 0.0414
+        },
+        {
+          "term": "accepted accounting",
+          "weight": 0.0407
+        },
+        {
+          "term": "accounting auditing",
+          "weight": 0.0407
+        },
+        {
+          "term": "end close",
+          "weight": 0.0404
+        },
+        {
+          "term": "budget forecast",
+          "weight": 0.0402
+        },
+        {
+          "term": "strategic financial",
+          "weight": 0.04
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 40.48,
+          "samples": 39
+        },
+        {
+          "coverage": 0.15,
+          "score": 56.89,
+          "samples": 43
+        },
+        {
+          "coverage": 0.23,
+          "score": 65.63,
+          "samples": 31
+        },
+        {
+          "coverage": 0.33,
+          "score": 81.95,
+          "samples": 5
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "11877150",
+          "title": "FINANCE",
+          "words": 448
+        },
+        {
+          "id": "23955183",
+          "title": "FINANCE ANALYST",
+          "words": 726
+        }
+      ]
+    },
+    "FITNESS": {
+      "samples": 117,
+      "avgWords": 696,
+      "medianWords": 689,
+      "p25Words": 509,
+      "p75Words": 849,
+      "metricsRate": 58,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 25
+      },
+      "requiredSkills": [
+        "Sales",
+        "Customer Service",
+        "Marketing",
+        "Scheduling",
+        "Excel",
+        "Payroll",
+        "Inventory",
+        "Leadership",
+        "CPR",
+        "Research",
+        "Phone",
+        "Budget",
+        "Personnel",
+        "Contracts",
+        "Financial",
+        "Training Programs",
+        "Power Point",
+        "Coaching",
+        "Credit",
+        "Microsoft Word",
+        "First Aid",
+        "Billing",
+        "Filing",
+        "Director",
+        "Administrative",
+        "PowerPoint",
+        "Seminars",
+        "Recruiting"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "fitness instructor",
+          "weight": 0.0758
+        },
+        {
+          "term": "fitness trainer",
+          "weight": 0.0741
+        },
+        {
+          "term": "strength conditioning",
+          "weight": 0.072
+        },
+        {
+          "term": "nsca",
+          "weight": 0.0709
+        },
+        {
+          "term": "personal trainer",
+          "weight": 0.07
+        },
+        {
+          "term": "group fitness",
+          "weight": 0.0677
+        },
+        {
+          "term": "fitness wellness",
+          "weight": 0.0668
+        },
+        {
+          "term": "fitness assessments",
+          "weight": 0.0662
+        },
+        {
+          "term": "fitness center",
+          "weight": 0.0661
+        },
+        {
+          "term": "personal training",
+          "weight": 0.0657
+        },
+        {
+          "term": "fitness programs",
+          "weight": 0.0649
+        },
+        {
+          "term": "zumba",
+          "weight": 0.0649
+        },
+        {
+          "term": "fitness goals",
+          "weight": 0.0645
+        },
+        {
+          "term": "exercise science",
+          "weight": 0.0622
+        },
+        {
+          "term": "group exercise",
+          "weight": 0.0607
+        },
+        {
+          "term": "fitness equipment",
+          "weight": 0.0583
+        },
+        {
+          "term": "fitness classes",
+          "weight": 0.0573
+        },
+        {
+          "term": "sports medicine",
+          "weight": 0.0569
+        },
+        {
+          "term": "workouts",
+          "weight": 0.0546
+        },
+        {
+          "term": "health promotion",
+          "weight": 0.0543
+        },
+        {
+          "term": "health fitness",
+          "weight": 0.0511
+        },
+        {
+          "term": "certified personal",
+          "weight": 0.0488
+        },
+        {
+          "term": "massage",
+          "weight": 0.0488
+        },
+        {
+          "term": "weight loss",
+          "weight": 0.0488
+        },
+        {
+          "term": "cardiovascular",
+          "weight": 0.0487
+        },
+        {
+          "term": "fitness",
+          "weight": 0.0487
+        },
+        {
+          "term": "yoga",
+          "weight": 0.0482
+        },
+        {
+          "term": "gym",
+          "weight": 0.0479
+        },
+        {
+          "term": "human performance",
+          "weight": 0.0478
+        },
+        {
+          "term": "health wellness",
+          "weight": 0.0459
+        },
+        {
+          "term": "physical education",
+          "weight": 0.0457
+        },
+        {
+          "term": "workout",
+          "weight": 0.0457
+        },
+        {
+          "term": "equipment operator",
+          "weight": 0.0439
+        },
+        {
+          "term": "healthy lifestyle",
+          "weight": 0.0435
+        },
+        {
+          "term": "wellness",
+          "weight": 0.0425
+        },
+        {
+          "term": "spa",
+          "weight": 0.0425
+        },
+        {
+          "term": "asc",
+          "weight": 0.042
+        },
+        {
+          "term": "patient safety",
+          "weight": 0.0415
+        },
+        {
+          "term": "athlete",
+          "weight": 0.0406
+        },
+        {
+          "term": "blood pressure",
+          "weight": 0.0406
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 32.72,
+          "samples": 46
+        },
+        {
+          "coverage": 0.14,
+          "score": 43.59,
+          "samples": 64
+        },
+        {
+          "coverage": 0.23,
+          "score": 58.0,
+          "samples": 7
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "17576030",
+          "title": "FITNESS CONSULTANT",
+          "words": 351
+        },
+        {
+          "id": "24444525",
+          "title": "FITNESS SPECIALIST",
+          "words": 626
+        }
+      ]
+    },
+    "HEALTHCARE": {
+      "samples": 115,
+      "avgWords": 854,
+      "medianWords": 763,
+      "p25Words": 654,
+      "p75Words": 967,
+      "metricsRate": 70,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 23
+      },
+      "requiredSkills": [
+        "Insurance",
+        "Scheduling",
+        "Billing",
+        "Customer Service",
+        "Reporting",
+        "Excel",
+        "Sales",
+        "Managing",
+        "Research",
+        "Marketing",
+        "Leadership",
+        "Financial",
+        "Database",
+        "PowerPoint",
+        "Project Management",
+        "Forms",
+        "Benefits",
+        "Staffing",
+        "Microsoft Office",
+        "Quality Assurance",
+        "Delivery",
+        "Administrative",
+        "Coding",
+        "Focus",
+        "Network",
+        "Personnel",
+        "Budget",
+        "Strategic"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "buch",
+          "weight": 0.0658
+        },
+        {
+          "term": "home healthcare",
+          "weight": 0.0516
+        },
+        {
+          "term": "hedis",
+          "weight": 0.0495
+        },
+        {
+          "term": "healthcare management",
+          "weight": 0.0445
+        },
+        {
+          "term": "experience healthcare",
+          "weight": 0.043
+        },
+        {
+          "term": "health information",
+          "weight": 0.042
+        },
+        {
+          "term": "maintained patient",
+          "weight": 0.0417
+        },
+        {
+          "term": "healthcare administration",
+          "weight": 0.0411
+        },
+        {
+          "term": "mds",
+          "weight": 0.041
+        },
+        {
+          "term": "daily living",
+          "weight": 0.0407
+        },
+        {
+          "term": "registered nurse",
+          "weight": 0.0406
+        },
+        {
+          "term": "hiring managers",
+          "weight": 0.039
+        },
+        {
+          "term": "assisted patients",
+          "weight": 0.0377
+        },
+        {
+          "term": "patient safety",
+          "weight": 0.0376
+        },
+        {
+          "term": "care services",
+          "weight": 0.0369
+        },
+        {
+          "term": "primary care",
+          "weight": 0.0368
+        },
+        {
+          "term": "cardiovascular",
+          "weight": 0.0366
+        },
+        {
+          "term": "respiratory",
+          "weight": 0.0365
+        },
+        {
+          "term": "revenue cycle",
+          "weight": 0.0361
+        },
+        {
+          "term": "patients medical",
+          "weight": 0.0361
+        },
+        {
+          "term": "nurse",
+          "weight": 0.0356
+        },
+        {
+          "term": "certified nursing",
+          "weight": 0.0355
+        },
+        {
+          "term": "depression",
+          "weight": 0.0354
+        },
+        {
+          "term": "ehr",
+          "weight": 0.0353
+        },
+        {
+          "term": "nursing care",
+          "weight": 0.0352
+        },
+        {
+          "term": "rn",
+          "weight": 0.035
+        },
+        {
+          "term": "internal medicine",
+          "weight": 0.035
+        },
+        {
+          "term": "triage",
+          "weight": 0.0348
+        },
+        {
+          "term": "managed care",
+          "weight": 0.0343
+        },
+        {
+          "term": "compassionate care",
+          "weight": 0.0342
+        },
+        {
+          "term": "medical professionals",
+          "weight": 0.0342
+        },
+        {
+          "term": "joint commission",
+          "weight": 0.0342
+        },
+        {
+          "term": "surgical",
+          "weight": 0.034
+        },
+        {
+          "term": "des",
+          "weight": 0.0335
+        },
+        {
+          "term": "moines",
+          "weight": 0.0335
+        },
+        {
+          "term": "personal trainer",
+          "weight": 0.0332
+        },
+        {
+          "term": "corresponded",
+          "weight": 0.0331
+        },
+        {
+          "term": "medical office",
+          "weight": 0.0331
+        },
+        {
+          "term": "glucose",
+          "weight": 0.0331
+        },
+        {
+          "term": "vitals",
+          "weight": 0.0331
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 18.97,
+          "samples": 107
+        },
+        {
+          "coverage": 0.15,
+          "score": 37.0,
+          "samples": 8
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "23138078",
+          "title": "HEALTHCARE ADMINISTRATOR",
+          "words": 627
+        },
+        {
+          "id": "51777546",
+          "title": "HEALTHCARE RECRUITER",
+          "words": 634
+        }
+      ]
+    },
+    "HR": {
+      "samples": 110,
+      "avgWords": 831,
+      "medianWords": 724,
+      "p25Words": 653,
+      "p75Words": 894,
+      "metricsRate": 72,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 5
+      },
+      "requiredSkills": [
+        "HR",
+        "Benefits",
+        "Payroll",
+        "Excel",
+        "Recruitment",
+        "Recruiting",
+        "Human Resources",
+        "Employee Relations",
+        "Personnel",
+        "Hiring",
+        "PowerPoint",
+        "Staffing",
+        "HRIS",
+        "Performance Management",
+        "Organizational",
+        "Leadership",
+        "Reporting",
+        "Customer Service",
+        "Insurance",
+        "Database",
+        "Filing",
+        "Coaching",
+        "Scheduling",
+        "ADP",
+        "SAP",
+        "Managing",
+        "Budget",
+        "Sales"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "experience hr",
+          "weight": 0.073
+        },
+        {
+          "term": "key results",
+          "weight": 0.0723
+        },
+        {
+          "term": "hr automation",
+          "weight": 0.0723
+        },
+        {
+          "term": "hr specialist",
+          "weight": 0.0703
+        },
+        {
+          "term": "current hr",
+          "weight": 0.0633
+        },
+        {
+          "term": "phr",
+          "weight": 0.0625
+        },
+        {
+          "term": "hr assistant",
+          "weight": 0.0584
+        },
+        {
+          "term": "shrm",
+          "weight": 0.0576
+        },
+        {
+          "term": "hr manager",
+          "weight": 0.0573
+        },
+        {
+          "term": "hiring hris",
+          "weight": 0.056
+        },
+        {
+          "term": "professional human",
+          "weight": 0.0552
+        },
+        {
+          "term": "advisory services",
+          "weight": 0.0536
+        },
+        {
+          "term": "hr coordinator",
+          "weight": 0.0527
+        },
+        {
+          "term": "employee handbooks",
+          "weight": 0.0523
+        },
+        {
+          "term": "job analysis",
+          "weight": 0.0523
+        },
+        {
+          "term": "hr generalist",
+          "weight": 0.0507
+        },
+        {
+          "term": "conduct new",
+          "weight": 0.0501
+        },
+        {
+          "term": "hr professional",
+          "weight": 0.0493
+        },
+        {
+          "term": "applicant tracking",
+          "weight": 0.0489
+        },
+        {
+          "term": "performance appraisal",
+          "weight": 0.0486
+        },
+        {
+          "term": "hiring managers",
+          "weight": 0.0485
+        },
+        {
+          "term": "hr related",
+          "weight": 0.0485
+        },
+        {
+          "term": "employment law",
+          "weight": 0.0476
+        },
+        {
+          "term": "unemployment claims",
+          "weight": 0.0466
+        },
+        {
+          "term": "hire paperwork",
+          "weight": 0.0466
+        },
+        {
+          "term": "eeoc",
+          "weight": 0.0466
+        },
+        {
+          "term": "exit interviews",
+          "weight": 0.0462
+        },
+        {
+          "term": "resources professional",
+          "weight": 0.0461
+        },
+        {
+          "term": "employee handbook",
+          "weight": 0.0457
+        },
+        {
+          "term": "hr business",
+          "weight": 0.0452
+        },
+        {
+          "term": "benefits compensation",
+          "weight": 0.0449
+        },
+        {
+          "term": "society human",
+          "weight": 0.0449
+        },
+        {
+          "term": "open enrollment",
+          "weight": 0.0446
+        },
+        {
+          "term": "hr functions",
+          "weight": 0.0443
+        },
+        {
+          "term": "fmla",
+          "weight": 0.0443
+        },
+        {
+          "term": "talent management",
+          "weight": 0.0439
+        },
+        {
+          "term": "hr director",
+          "weight": 0.0439
+        },
+        {
+          "term": "hr policies",
+          "weight": 0.0438
+        },
+        {
+          "term": "employees management",
+          "weight": 0.0434
+        },
+        {
+          "term": "hr team",
+          "weight": 0.0434
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 69.8,
+          "samples": 10
+        },
+        {
+          "coverage": 0.14,
+          "score": 74.45,
+          "samples": 41
+        },
+        {
+          "coverage": 0.24,
+          "score": 83.47,
+          "samples": 44
+        },
+        {
+          "coverage": 0.34,
+          "score": 91.75,
+          "samples": 14
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "16852973",
+          "title": "HR ADMINISTRATOR/MARKETING ASSOCIATE HR ADMINISTRATOR",
+          "words": 633
+        },
+        {
+          "id": "22323967",
+          "title": "HR SPECIALIST, US HR OPERATIONS",
+          "words": 677
+        }
+      ]
+    },
+    "INFORMATION-TECHNOLOGY": {
+      "samples": 120,
+      "avgWords": 904,
+      "medianWords": 817,
+      "p25Words": 677,
+      "p75Words": 1062,
+      "metricsRate": 71,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 99,
+        "Skills": 94,
+        "Certifications": 18
+      },
+      "requiredSkills": [
+        "Network",
+        "Hardware",
+        "SQL",
+        "Information Technology",
+        "Database",
+        "Active Directory",
+        "Servers",
+        "Project Management",
+        "Troubleshooting",
+        "Budget",
+        "Enterprise",
+        "Leadership",
+        "Disaster Recovery",
+        "Help Desk",
+        "Technical Support",
+        "LAN",
+        "Linux",
+        "Managing",
+        "Personnel",
+        "Upgrades",
+        "Operating Systems",
+        "Backup",
+        "Cisco",
+        "Networking",
+        "Windows 7",
+        "Excel",
+        "Windows",
+        "IP"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "sksit",
+          "weight": 0.066
+        },
+        {
+          "term": "safelite",
+          "weight": 0.0623
+        },
+        {
+          "term": "technology specialist",
+          "weight": 0.0614
+        },
+        {
+          "term": "disa",
+          "weight": 0.0601
+        },
+        {
+          "term": "technology manager",
+          "weight": 0.0567
+        },
+        {
+          "term": "font",
+          "weight": 0.0524
+        },
+        {
+          "term": "desk support",
+          "weight": 0.0516
+        },
+        {
+          "term": "cover letter",
+          "weight": 0.0511
+        },
+        {
+          "term": "microsoft exchange",
+          "weight": 0.0497
+        },
+        {
+          "term": "experience information",
+          "weight": 0.0493
+        },
+        {
+          "term": "director information",
+          "weight": 0.0492
+        },
+        {
+          "term": "backup exec",
+          "weight": 0.0491
+        },
+        {
+          "term": "information assurance",
+          "weight": 0.045
+        },
+        {
+          "term": "drupal",
+          "weight": 0.045
+        },
+        {
+          "term": "firewalls",
+          "weight": 0.045
+        },
+        {
+          "term": "network associate",
+          "weight": 0.0445
+        },
+        {
+          "term": "certified network",
+          "weight": 0.0439
+        },
+        {
+          "term": "migrating",
+          "weight": 0.0439
+        },
+        {
+          "term": "hyper-v",
+          "weight": 0.0436
+        },
+        {
+          "term": "symantec",
+          "weight": 0.0436
+        },
+        {
+          "term": "netware",
+          "weight": 0.0432
+        },
+        {
+          "term": "asp.net",
+          "weight": 0.0431
+        },
+        {
+          "term": "novell",
+          "weight": 0.0431
+        },
+        {
+          "term": "avaya",
+          "weight": 0.0425
+        },
+        {
+          "term": "cisco routers",
+          "weight": 0.0425
+        },
+        {
+          "term": "cisco certified",
+          "weight": 0.0418
+        },
+        {
+          "term": "comptia",
+          "weight": 0.0416
+        },
+        {
+          "term": "voip",
+          "weight": 0.0413
+        },
+        {
+          "term": "vms",
+          "weight": 0.0404
+        },
+        {
+          "term": "exchange server",
+          "weight": 0.0397
+        },
+        {
+          "term": "microsoft sql",
+          "weight": 0.0397
+        },
+        {
+          "term": "uptime",
+          "weight": 0.0396
+        },
+        {
+          "term": "help desk",
+          "weight": 0.0391
+        },
+        {
+          "term": "sql database",
+          "weight": 0.0389
+        },
+        {
+          "term": "systems security",
+          "weight": 0.0389
+        },
+        {
+          "term": "technology consultant",
+          "weight": 0.0389
+        },
+        {
+          "term": "group policy",
+          "weight": 0.0387
+        },
+        {
+          "term": "disaster recovery",
+          "weight": 0.0383
+        },
+        {
+          "term": "ccna",
+          "weight": 0.0382
+        },
+        {
+          "term": "network engineer",
+          "weight": 0.0382
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 59.24,
+          "samples": 37
+        },
+        {
+          "coverage": 0.16,
+          "score": 58.85,
+          "samples": 50
+        },
+        {
+          "coverage": 0.24,
+          "score": 72.02,
+          "samples": 30
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "36856210",
+          "title": "INFORMATION TECHNOLOGY",
+          "words": 599
+        },
+        {
+          "id": "21780877",
+          "title": "INFORMATION TECHNOLOGY SPECIALIST GS11",
+          "words": 786
+        }
+      ]
+    },
+    "PUBLIC-RELATIONS": {
+      "samples": 111,
+      "avgWords": 863,
+      "medianWords": 746,
+      "p25Words": 641,
+      "p75Words": 914,
+      "metricsRate": 68,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 97,
+        "Certifications": 11
+      },
+      "requiredSkills": [
+        "Marketing",
+        "Public Relations",
+        "Excel",
+        "Advertising",
+        "Press Releases",
+        "Sales",
+        "PowerPoint",
+        "Customer Service",
+        "Research",
+        "Budget",
+        "Materials",
+        "Media Relations",
+        "Press",
+        "PR",
+        "Event Planning",
+        "Microsoft Office",
+        "Presentations",
+        "Proposals",
+        "Video",
+        "Website",
+        "Special Events",
+        "Managing",
+        "Conferences",
+        "Editing",
+        "Personnel",
+        "Leadership",
+        "Fundraising",
+        "Photoshop"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "postdoctoral",
+          "weight": 0.0664
+        },
+        {
+          "term": "press conferences",
+          "weight": 0.0645
+        },
+        {
+          "term": "relations social",
+          "weight": 0.0602
+        },
+        {
+          "term": "jamie",
+          "weight": 0.0579
+        },
+        {
+          "term": "releases media",
+          "weight": 0.057
+        },
+        {
+          "term": "crisis communications",
+          "weight": 0.0553
+        },
+        {
+          "term": "copywriting",
+          "weight": 0.0526
+        },
+        {
+          "term": "communications strategies",
+          "weight": 0.0515
+        },
+        {
+          "term": "relations intern",
+          "weight": 0.0498
+        },
+        {
+          "term": "palm beach",
+          "weight": 0.0476
+        },
+        {
+          "term": "speeches",
+          "weight": 0.0473
+        },
+        {
+          "term": "followers",
+          "weight": 0.0462
+        },
+        {
+          "term": "relations campaigns",
+          "weight": 0.0462
+        },
+        {
+          "term": "relations media",
+          "weight": 0.0462
+        },
+        {
+          "term": "media relations",
+          "weight": 0.046
+        },
+        {
+          "term": "appearances",
+          "weight": 0.0457
+        },
+        {
+          "term": "wrote press",
+          "weight": 0.0457
+        },
+        {
+          "term": "relations manager",
+          "weight": 0.0456
+        },
+        {
+          "term": "experience public",
+          "weight": 0.0449
+        },
+        {
+          "term": "media coverage",
+          "weight": 0.0444
+        },
+        {
+          "term": "media platforms",
+          "weight": 0.0435
+        },
+        {
+          "term": "garnishes",
+          "weight": 0.0429
+        },
+        {
+          "term": "pitches",
+          "weight": 0.0427
+        },
+        {
+          "term": "hyundai",
+          "weight": 0.0423
+        },
+        {
+          "term": "pacs",
+          "weight": 0.0422
+        },
+        {
+          "term": "media outreach",
+          "weight": 0.0416
+        },
+        {
+          "term": "press releases",
+          "weight": 0.0414
+        },
+        {
+          "term": "corporate communications",
+          "weight": 0.0414
+        },
+        {
+          "term": "needs market",
+          "weight": 0.0413
+        },
+        {
+          "term": "adobe indesign",
+          "weight": 0.0411
+        },
+        {
+          "term": "pitched",
+          "weight": 0.0409
+        },
+        {
+          "term": "alcoholic",
+          "weight": 0.0407
+        },
+        {
+          "term": "media kits",
+          "weight": 0.0404
+        },
+        {
+          "term": "media outlets",
+          "weight": 0.0399
+        },
+        {
+          "term": "relations marketing",
+          "weight": 0.0396
+        },
+        {
+          "term": "beer",
+          "weight": 0.0395
+        },
+        {
+          "term": "society america",
+          "weight": 0.0395
+        },
+        {
+          "term": "presentations press",
+          "weight": 0.0395
+        },
+        {
+          "term": "media strategy",
+          "weight": 0.0395
+        },
+        {
+          "term": "savannah",
+          "weight": 0.0394
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.07,
+          "score": 46.84,
+          "samples": 24
+        },
+        {
+          "coverage": 0.15,
+          "score": 62.24,
+          "samples": 37
+        },
+        {
+          "coverage": 0.24,
+          "score": 73.41,
+          "samples": 39
+        },
+        {
+          "coverage": 0.35,
+          "score": 82.49,
+          "samples": 10
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "31392754",
+          "title": "PUBLIC RELATIONS LIAISON/SALES REPRESENTATIVE",
+          "words": 817
+        },
+        {
+          "id": "23143731",
+          "title": "PUBLIC RELATIONS DIRECTOR",
+          "words": 678
+        }
+      ]
+    },
+    "SALES": {
+      "samples": 116,
+      "avgWords": 663,
+      "medianWords": 668,
+      "p25Words": 409,
+      "p75Words": 831,
+      "metricsRate": 54,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 98,
+        "Skills": 97,
+        "Certifications": 3
+      },
+      "requiredSkills": [
+        "Sales",
+        "Customer Service",
+        "Inventory",
+        "Excel",
+        "Marketing",
+        "Credit",
+        "Telephone",
+        "Phone",
+        "Closing",
+        "Merchandising",
+        "Shipping",
+        "Money",
+        "Leadership",
+        "Staffing",
+        "Selling",
+        "Time Management",
+        "Receiving",
+        "Excellent Customer Service",
+        "Pricing",
+        "Retail",
+        "Listening",
+        "PowerPoint",
+        "Retail Sales",
+        "Cashier",
+        "POS",
+        "Customer Relations",
+        "Materials",
+        "Excellent Communication"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "experience sales",
+          "weight": 0.0458
+        },
+        {
+          "term": "housekeeper",
+          "weight": 0.0411
+        },
+        {
+          "term": "alerted",
+          "weight": 0.0405
+        },
+        {
+          "term": "issue receipts",
+          "weight": 0.0396
+        },
+        {
+          "term": "dealership",
+          "weight": 0.039
+        },
+        {
+          "term": "drawers making",
+          "weight": 0.0384
+        },
+        {
+          "term": "store included",
+          "weight": 0.0382
+        },
+        {
+          "term": "payment cash",
+          "weight": 0.0382
+        },
+        {
+          "term": "line cook",
+          "weight": 0.0378
+        },
+        {
+          "term": "current sales",
+          "weight": 0.0377
+        },
+        {
+          "term": "specific products",
+          "weight": 0.0371
+        },
+        {
+          "term": "office machines",
+          "weight": 0.0371
+        },
+        {
+          "term": "inform customers",
+          "weight": 0.0365
+        },
+        {
+          "term": "friendly engaging",
+          "weight": 0.0361
+        },
+        {
+          "term": "greet customers",
+          "weight": 0.0358
+        },
+        {
+          "term": "senior sales",
+          "weight": 0.0358
+        },
+        {
+          "term": "facsimile",
+          "weight": 0.0358
+        },
+        {
+          "term": "fitting",
+          "weight": 0.0351
+        },
+        {
+          "term": "products sales",
+          "weight": 0.0349
+        },
+        {
+          "term": "customers entering",
+          "weight": 0.0349
+        },
+        {
+          "term": "equipment operator",
+          "weight": 0.0345
+        },
+        {
+          "term": "showroom",
+          "weight": 0.0345
+        },
+        {
+          "term": "forklift",
+          "weight": 0.0345
+        },
+        {
+          "term": "merchandiser",
+          "weight": 0.0342
+        },
+        {
+          "term": "credit debit",
+          "weight": 0.0341
+        },
+        {
+          "term": "pallets",
+          "weight": 0.0341
+        },
+        {
+          "term": "personal recommendations",
+          "weight": 0.0337
+        },
+        {
+          "term": "bins",
+          "weight": 0.0337
+        },
+        {
+          "term": "restocked inventory",
+          "weight": 0.0337
+        },
+        {
+          "term": "clothes",
+          "weight": 0.0337
+        },
+        {
+          "term": "merchandise customers",
+          "weight": 0.0334
+        },
+        {
+          "term": "closed store",
+          "weight": 0.0334
+        },
+        {
+          "term": "closing cash",
+          "weight": 0.033
+        },
+        {
+          "term": "stocked shelves",
+          "weight": 0.033
+        },
+        {
+          "term": "customers assist",
+          "weight": 0.033
+        },
+        {
+          "term": "upselling",
+          "weight": 0.033
+        },
+        {
+          "term": "swim",
+          "weight": 0.033
+        },
+        {
+          "term": "described",
+          "weight": 0.0329
+        },
+        {
+          "term": "customers sales",
+          "weight": 0.0329
+        },
+        {
+          "term": "prospective customers",
+          "weight": 0.0324
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.05,
+          "score": 25.84,
+          "samples": 89
+        },
+        {
+          "coverage": 0.13,
+          "score": 36.53,
+          "samples": 24
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "87118391",
+          "title": "SALES",
+          "words": 643
+        },
+        {
+          "id": "27607632",
+          "title": "SALES",
+          "words": 457
+        }
+      ]
+    },
+    "TEACHER": {
+      "samples": 102,
+      "avgWords": 689,
+      "medianWords": 694,
+      "p25Words": 459,
+      "p75Words": 799,
+      "metricsRate": 54,
+      "sectionRates": {
+        "Professional summary": 100,
+        "Work experience": 100,
+        "Education": 100,
+        "Skills": 95,
+        "Certifications": 23
+      },
+      "requiredSkills": [
+        "Teaching",
+        "Teacher",
+        "Progress",
+        "Excel",
+        "PowerPoint",
+        "Instruction",
+        "Materials",
+        "Lesson Plans",
+        "Conferences",
+        "Academic",
+        "Customer Service",
+        "Lesson Planning",
+        "Mathematics",
+        "Reading",
+        "Time Management",
+        "Workshops",
+        "Math",
+        "Microsoft Office",
+        "Research",
+        "Administrative",
+        "Database",
+        "Sales",
+        "Director",
+        "Critical Thinking",
+        "Managing",
+        "Leadership",
+        "Arts",
+        "English"
+      ],
+      "tfidfKeywords": [
+        {
+          "term": "experience teacher",
+          "weight": 0.0688
+        },
+        {
+          "term": "floral",
+          "weight": 0.0678
+        },
+        {
+          "term": "preschool",
+          "weight": 0.0669
+        },
+        {
+          "term": "ela",
+          "weight": 0.0661
+        },
+        {
+          "term": "classroom environment",
+          "weight": 0.0615
+        },
+        {
+          "term": "iep",
+          "weight": 0.061
+        },
+        {
+          "term": "teacher august",
+          "weight": 0.0605
+        },
+        {
+          "term": "differentiated instruction",
+          "weight": 0.06
+        },
+        {
+          "term": "fellow teachers",
+          "weight": 0.0591
+        },
+        {
+          "term": "student performance",
+          "weight": 0.0587
+        },
+        {
+          "term": "parent-teacher",
+          "weight": 0.0582
+        },
+        {
+          "term": "teaching methods",
+          "weight": 0.0581
+        },
+        {
+          "term": "classroom teacher",
+          "weight": 0.0581
+        },
+        {
+          "term": "social studies",
+          "weight": 0.058
+        },
+        {
+          "term": "teacher current",
+          "weight": 0.056
+        },
+        {
+          "term": "differentiated",
+          "weight": 0.0554
+        },
+        {
+          "term": "childhood education",
+          "weight": 0.0552
+        },
+        {
+          "term": "language arts",
+          "weight": 0.0552
+        },
+        {
+          "term": "lead teacher",
+          "weight": 0.0546
+        },
+        {
+          "term": "activities behaviors",
+          "weight": 0.054
+        },
+        {
+          "term": "lesson planning",
+          "weight": 0.0537
+        },
+        {
+          "term": "classroom management",
+          "weight": 0.0536
+        },
+        {
+          "term": "units projects",
+          "weight": 0.0527
+        },
+        {
+          "term": "created lesson",
+          "weight": 0.0527
+        },
+        {
+          "term": "variety teaching",
+          "weight": 0.0527
+        },
+        {
+          "term": "lessons units",
+          "weight": 0.0527
+        },
+        {
+          "term": "grade teacher",
+          "weight": 0.0524
+        },
+        {
+          "term": "teacher january",
+          "weight": 0.0524
+        },
+        {
+          "term": "common core",
+          "weight": 0.0522
+        },
+        {
+          "term": "special education",
+          "weight": 0.0519
+        },
+        {
+          "term": "discuss student",
+          "weight": 0.0517
+        },
+        {
+          "term": "differentiated learning",
+          "weight": 0.0517
+        },
+        {
+          "term": "needs students",
+          "weight": 0.0512
+        },
+        {
+          "term": "lectures discussions",
+          "weight": 0.0506
+        },
+        {
+          "term": "school teacher",
+          "weight": 0.0506
+        },
+        {
+          "term": "social development",
+          "weight": 0.05
+        },
+        {
+          "term": "individual classroom",
+          "weight": 0.0495
+        },
+        {
+          "term": "early childhood",
+          "weight": 0.0492
+        },
+        {
+          "term": "taught students",
+          "weight": 0.049
+        },
+        {
+          "term": "children parents",
+          "weight": 0.049
+        }
+      ],
+      "scorePoints": [
+        {
+          "coverage": 0.06,
+          "score": 36.31,
+          "samples": 51
+        },
+        {
+          "coverage": 0.15,
+          "score": 46.38,
+          "samples": 37
+        },
+        {
+          "coverage": 0.25,
+          "score": 62.55,
+          "samples": 13
+        }
+      ],
+      "sampleResumes": [
+        {
+          "id": "12467531",
+          "title": "TEACHER",
+          "words": 869
+        },
+        {
+          "id": "29797594",
+          "title": "TEACHER",
+          "words": 768
+        }
+      ]
+    }
+  }
+}
